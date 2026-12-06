@@ -1,0 +1,165 @@
+^Rice, white, long-grain, regular, enriched, cooked$
+^Rice, brown, long-grain, cooked$
+^Rice, white, long-grain, parboiled, enriched, cooked$
+^Rice, white, glutinous, unenriched, cooked$
+^Cereals, oats, regular and quick, not fortified, dry$
+^Cereals, oats, regular and quick, unenriched, cooked with water
+^Wheat flour, whole-grain$
+^Wheat flour, white, all-purpose, enriched, bleached$
+^Semolina, enriched$
+^Bulgur, cooked$
+^Quinoa, cooked$
+^Couscous, cooked$
+^Millet, cooked$
+^Barley, pearled, cooked$
+^Pasta, cooked, enriched, without added salt$
+^Noodles, egg, cooked, enriched, with added salt$
+^Rice noodles, cooked$
+^Bread, white, commercially prepared
+^Bread, whole-wheat, commercially prepared$
+^Bread, pita, white, enriched$
+^Tortillas, ready-to-bake or -fry, flour, refrigerated$
+^Tortillas, ready-to-bake or -fry, corn$
+^Lentils, mature seeds, cooked, boiled, without salt$
+^Chickpeas \(garbanzo beans, bengal gram\), mature seeds, cooked, boiled, without salt$
+^Beans, kidney, all types, mature seeds, cooked, boiled, without salt$
+^Beans, black, mature seeds, cooked, boiled, without salt$
+^Mung beans, mature seeds, cooked, boiled, without salt$
+^Mung beans, mature seeds, sprouted, raw$
+^Mungo beans, mature seeds, cooked, boiled, without salt$
+^Pigeon peas \(red gram\), mature seeds, cooked, boiled, without salt$
+^Soybeans, mature seeds, roasted, no salt added$
+^Tofu, firm, prepared with calcium sulfate and magnesium chloride \(nigari\)$
+^Peanut butter, smooth style, without salt$
+^Peanuts, all types, dry-roasted, without salt$
+^Hummus, home prepared$
+^Milk, whole, 3.25% milkfat, with added vitamin D$
+^Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D$
+^Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D$
+^Milk, nonfat, fluid, with added vitamin A and vitamin D \(fat free or skim\)$
+^Yogurt, plain, whole milk$
+^Yogurt, Greek, plain, whole milk$
+^Cheese, cheddar$
+^Cheese, mozzarella, whole milk$
+^Cheese, cottage, creamed, large or small curd$
+^Butter, salted$
+^Butter oil, anhydrous$
+^Cream, fluid, heavy whipping$
+^Ice creams, vanilla$
+^Egg, whole, raw, fresh$
+^Egg, whole, cooked, hard-boiled$
+^Egg, whole, cooked, fried$
+^Egg, whole, cooked, scrambled$
+^Egg, whole, cooked, poached$
+^Egg, whole, cooked, omelet$
+^Egg, white, raw, fresh$
+^Chicken, broilers or fryers, breast, meat only, cooked, roasted$
+^Chicken, broilers or fryers, thigh, meat only, cooked, roasted$
+^Chicken, broilers or fryers, dark meat, drumstick, meat only, cooked, roasted$
+^Chicken, broilers or fryers, meat only, cooked, roasted$
+^Beef, ground, 80% lean meat / 20% fat, crumbles, cooked, pan-browned$
+^Beef, ground, 90% lean meat / 10% fat, crumbles, cooked, pan-browned$
+^Game meat, goat, cooked, roasted$
+^Lamb, leg, whole \(shank and sirloin\), separable lean only, trimmed to 1/4" fat, choice, cooked, roasted$
+^Pork, fresh, loin, center loin \(chops\), bone-in, separable lean only, cooked, broiled$
+^Fish, salmon, Atlantic, farmed, cooked, dry heat$
+^Fish, tuna, light, canned in water, drained solids$
+^Fish, tilapia, cooked, dry heat$
+^Fish, cod, Atlantic, cooked, dry heat$
+^Crustaceans, shrimp, cooked$
+^Fish, mackerel, Atlantic, cooked, dry heat$
+^Fish, sardine, Atlantic, canned in oil, drained solids with bone$
+^Potatoes, boiled, cooked without skin, flesh, without salt$
+^Potatoes, baked, flesh and skin, without salt$
+^Sweet potato, cooked, boiled, without skin$
+^Tomatoes, red, ripe, raw, year round average$
+^Onions, raw$
+^Carrots, raw$
+^Carrots, cooked, boiled, drained, without salt$
+^Cucumber, with peel, raw$
+^Spinach, raw$
+^Spinach, cooked, boiled, drained, without salt$
+^Cabbage, raw$
+^Cauliflower, raw$
+^Cauliflower, cooked, boiled, drained, without salt$
+^Broccoli, raw$
+^Okra, raw$
+^Okra, cooked, boiled, drained, without salt$
+^Eggplant, raw$
+^Eggplant, cooked, boiled, drained, without salt$
+^Peas, green, raw$
+^Peas, green, frozen, cooked, boiled, drained, without salt$
+^Beans, snap, green, raw$
+^Peppers, sweet, green, raw$
+^Corn, sweet, yellow, cooked, boiled, drained, without salt$
+^Lettuce, iceberg \(includes crisphead types\), raw$
+^Mushrooms, white, raw$
+^Gourd, white-flowered \(calabash\), cooked, boiled, drained, without salt$
+^Balsam-pear \(bitter gourd\), pods, cooked, boiled, drained, without salt$
+^Pumpkin, cooked, boiled, drained, without salt$
+^Beets, raw$
+^Radishes, raw$
+^Garlic, raw$
+^Ginger root, raw$
+^Coriander \(cilantro\) leaves, raw$
+^Spearmint, fresh$
+^Plantains, green, boiled$
+^Apples, raw, with skin$
+^Bananas, raw$
+^Mangos, raw$
+^Oranges, raw, all commercial varieties$
+^Papayas, raw$
+^Grapes, red or green \(European type, such as Thompson seedless\), raw$
+^Watermelon, raw$
+^Pineapple, raw, all varieties$
+^Guavas, common, raw$
+^Pomegranates, raw$
+^Strawberries, raw$
+^Blueberries, raw$
+^Pears, raw$
+^Peaches, yellow, raw$
+^Kiwifruit, green, raw$
+^Lemons, raw, without peel$
+^Dates, medjool$
+^Raisins, dark, seedless$
+^Nuts, coconut meat, raw$
+^Nuts, coconut water \(liquid from coconuts\)$
+^Avocados, raw, all commercial varieties$
+^Jackfruit, raw$
+^Litchis, raw$
+^Sapodilla, raw$
+^Sugar-apples, \(sweetsop\), raw$
+^Figs, raw$
+^Nuts, almonds$
+^Nuts, cashew nuts, raw$
+^Nuts, walnuts, english$
+^Nuts, pistachio nuts, raw$
+^Seeds, sesame seeds, whole, dried$
+^Seeds, chia seeds, dried$
+^Seeds, flaxseed$
+^Seeds, sunflower seed kernels, dried$
+^Oil, soybean, salad or cooking$
+^Oil, olive, salad or cooking$
+^Oil, coconut$
+^Oil, mustard$
+^Oil, sunflower, linoleic, \(approx. 65%\)$
+^Sugars, granulated$
+^Honey$
+^Jams and preserves$
+^Chocolate, dark, 70-85% cacao solids$
+^Candies, milk chocolate$
+^Beverages, coffee, brewed, prepared with tap water$
+^Beverages, tea, black, brewed, prepared with tap water$
+^Orange juice, raw$
+^Apple juice, canned or bottled, unsweetened, without added ascorbic acid$
+^Beverages, carbonated, cola, regular$
+^Alcoholic beverage, beer, regular, all$
+^Alcoholic beverage, wine, table, red$
+^Soymilk, original and vanilla, unfortified$
+^Beverages, almond milk, unsweetened, shelf stable$
+^Beverages, water, tap, drinking$
+^Salt, table$
+^Spices, turmeric, ground$
+^Tamarinds, raw$
+^Rolls, dinner, plain, commercially prepared
+^Rolls, dinner, whole-wheat$

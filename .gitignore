@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.next/
+.turbo/
+.expo/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+android/
+ios/
+.DS_Store
+dist-e2e/

@@ -1,0 +1,4 @@
+{
+  "extends": "./tsconfig.json",
+  "exclude": ["src/**/*.test.ts", "src/test-utils/**", "src/db/seed/**", "src/db/migrate.ts", "src/modules/ai/food-eval/**"]
+}

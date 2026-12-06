@@ -1,0 +1,55 @@
+[
+  {
+    "file": "lottie/assistant-orb.json",
+    "title": "Holographic Orb Animation",
+    "creator": "Studuo",
+    "source": "LottieFiles",
+    "pageUrl": "https://lottiefiles.com/free-animation/holographic-orb-animation-Ne1NPOu8lB",
+    "license": "Lottie Simple License (https://lottiefiles.com/page/license)",
+    "changes": "Recoloured blue, purple and gold to FitCraft cobalt #3D5BFF, sky #8DB6FF and pale sky #C4DAFF."
+  },
+  {
+    "file": "lottie/loading-pulse.json",
+    "title": "Loading Dots Blue",
+    "creator": "Umer Khawer",
+    "source": "LottieFiles",
+    "pageUrl": "https://lottiefiles.com/free-animation/loading-dots-blue-FKLnla7VWy",
+    "license": "Lottie Simple License (https://lottiefiles.com/page/license)",
+    "changes": "Recoloured to FitCraft cobalt and sky."
+  },
+  {
+    "file": "lottie/streak-flame.json",
+    "title": "Fire",
+    "creator": "LottieFiles Mobile",
+    "source": "LottieFiles",
+    "pageUrl": "https://lottiefiles.com/free-animation/fire-NG4n3YU51z",
+    "license": "Lottie Simple License (https://lottiefiles.com/page/license)",
+    "changes": "Recoloured to FitCraft cobalt and sky."
+  },
+  {
+    "file": "lottie/celebrate.json",
+    "title": "success confetti",
+    "creator": "Deepesh Reddy",
+    "source": "LottieFiles",
+    "pageUrl": "https://lottiefiles.com/free-animation/success-confetti-f5PdexvrBK",
+    "license": "Lottie Simple License (https://lottiefiles.com/page/license)",
+    "changes": "Recoloured to FitCraft cobalt and sky."
+  },
+  {
+    "file": "(icons) phosphor-react-native",
+    "title": "Phosphor Icons",
+    "source": "https://phosphoricons.com",
+    "license": "MIT"
+  },
+  {
+    "file": "(fonts) Red Hat Display, Red Hat Text, Red Hat Mono",
+    "source": "Google Fonts via @expo-google-fonts",
+    "license": "SIL Open Font License 1.1"
+  },
+  {
+    "file": "photos/*.jpg",
+    "source": "Pexels and Unsplash",
+    "license": "Pexels License / Unsplash License",
+    "details": "See photos/credits.json for each photo, page and photographer."
+  }
+]

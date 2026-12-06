@@ -1,0 +1,1559 @@
+{
+  "about": "Credits for the demo YogaCraft, GymCraft and Marketplace media. Every url/poster returned HTTP 200 with an image/* or video/* content type (curl -sIL, generic user agent) on 2026-11-19. Video length and size were read from each file.",
+  "licences": {
+    "Pexels License": "https://www.pexels.com/license/",
+    "Unsplash License": "https://unsplash.com/license",
+    "Mixkit Stock Video Free License": "https://mixkit.co/license/#videoFree"
+  },
+  "licenceNotes": [
+    "Pexels License: free for commercial use, no attribution required; identifiable people must not appear in a bad light or seem to endorse FitCraft; do not resell unaltered copies or redistribute on stock sites.",
+    "Unsplash License: free for commercial use, no attribution required; Unsplash+ (plus.unsplash.com) photos are not covered and none are used; do not compile photos to build a competing service.",
+    "Mixkit Stock Video Free License: free for commercial use, no attribution required; only clips whose page states this licence (not the Mixkit Restricted License) are used.",
+    "Teacher and class images show real, identifiable people standing in for fictional sample teachers. Keep them labelled as sample content, never attach quotes or endorsements to them, and replace them with consented photos before a public launch."
+  ],
+  "unfilled": [
+    {
+      "key": "dead-bug",
+      "group": "exercise",
+      "reason": "No clip or still of a true dead bug on Pexels, Mixkit or Unsplash; poster and video stay null."
+    },
+    {
+      "key": "hip-hinge-drill",
+      "group": "exercise",
+      "reason": "No clip or still of a dowel or bodyweight hip hinge drill; poster and video stay null."
+    }
+  ],
+  "items": [
+    {
+      "key": "yoga-foundations",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/woman-in-black-shirt-and-gray-pants-doing-yoga-6648798/",
+      "creator": "Ivan S",
+      "creatorUrl": "https://www.pexels.com/@ivan-s/",
+      "licence": "Pexels License",
+      "alt": "A man in grey sinks into a low lunge on a dark mat in a pale brick studio, seen from the side.",
+      "url": "https://images.pexels.com/photos/6648798/pexels-photo-6648798.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "build-your-morning-flow",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/grayscale-photo-of-a-person-stretching-near-a-glass-window-4239238/",
+      "creator": "Leticia NEGALÊ",
+      "creatorUrl": "https://www.pexels.com/@leticia-negale-2671210/",
+      "licence": "Pexels License",
+      "alt": "Black-and-white photo of a person folding forward on a mat beside a rain-streaked window.",
+      "url": "https://images.pexels.com/photos/4239238/pexels-photo-4239238.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "hips-and-lower-back",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/black-and-white-photo-of-a-man-stretching-13849184/",
+      "creator": "RAY LEI",
+      "creatorUrl": "https://www.pexels.com/@ray-lei-2809836/",
+      "licence": "Pexels License",
+      "alt": "Black-and-white photo of a man in a pigeon-style hip stretch beside a row of tall windows.",
+      "url": "https://images.pexels.com/photos/13849184/pexels-photo-13849184.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "breath-and-balance",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/man-bending-his-body-near-windows-8853910/",
+      "creator": "Los Muertos Crew",
+      "creatorUrl": "https://www.pexels.com/@cristian-rojas/",
+      "licence": "Pexels License",
+      "alt": "Silhouette of a person balancing on one leg in a dancer's pose in front of large windows.",
+      "url": "https://images.pexels.com/photos/8853910/pexels-photo-8853910.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "gym-foundations",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/a-rack-of-weights-and-other-equipment-in-a-gym-27810162/",
+      "creator": "Jonathan Borba",
+      "creatorUrl": "https://www.pexels.com/@jonathanborba/",
+      "licence": "Pexels License",
+      "alt": "Rows of black weight plates on a steel rack against a grey concrete-block wall.",
+      "url": "https://images.pexels.com/photos/27810162/pexels-photo-27810162.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "first-pull-up",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/a-man-doing-pull-ups-6389082/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "Black-and-white photo of a man doing pull-ups in a misty gym, seen from behind.",
+      "url": "https://images.pexels.com/photos/6389082/pexels-photo-6389082.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "dumbbell-strength-at-home",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/black-and-silver-dumbbells-3931367/",
+      "creator": "Andrea Piacquadio",
+      "creatorUrl": "https://www.pexels.com/@olly/",
+      "licence": "Pexels License",
+      "alt": "Two black hex dumbbells resting on a cool blue-grey floor.",
+      "url": "https://images.pexels.com/photos/3931367/pexels-photo-3931367.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "lower-body-power",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Unsplash",
+      "pageUrl": "https://unsplash.com/photos/empty-gym-with-power-rack-barbells-and-weights-j4T5z94b8ns",
+      "creator": "Mirko Meister",
+      "creatorUrl": "https://unsplash.com/@stillsbymirko",
+      "licence": "Unsplash License",
+      "alt": "An empty, desaturated gym with a steel power rack, a loaded barbell and weight plates.",
+      "url": "https://images.unsplash.com/photo-1784798228092-659924b1a15b?auto=format&fit=crop&w=1200&q=80",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "yoga-foundations/1",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/calm-meditation-in-abandoned-industrial-setting-31794200/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "A man sits cross-legged on a mat in an empty concrete loft with tall windows, breathing slowly with his eyes closed.",
+      "url": "https://videos.pexels.com/video-files/31794200/13544703_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794200/pexels-photo-31794200.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 28.6,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "yoga-foundations/2",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-woman-doing-yoga-4352406/",
+      "creator": "olia danilevich",
+      "creatorUrl": "https://www.pexels.com/@olia-danilevich/",
+      "licence": "Pexels License",
+      "alt": "A woman in a white top holds warrior II on a mat by a misty lake shore.",
+      "url": "https://videos.pexels.com/video-files/4352406/4352406-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/4352406/asana-body-meditation-yoga-4352406.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 21.0,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "yoga-foundations/3",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/woman-doing-yoga-at-home-6933190/",
+      "creator": "Mikhail Nilov",
+      "creatorUrl": "https://www.pexels.com/@mikhail-nilov/",
+      "licence": "Pexels License",
+      "alt": "A woman balances in tree pose with her palms together on a dark mat in a room with grey walls.",
+      "url": "https://videos.pexels.com/video-files/6933190/6933190-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/6933190/anxiety-appartment-aromatherapy-awake-6933190.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 10.7,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "yoga-foundations/4",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-practicing-yoga-in-industrial-loft-space-31794150/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "Side view of a man lying face down on a mat who lifts into cobra and presses back to plank in a concrete loft.",
+      "url": "https://videos.pexels.com/video-files/31794150/13544689_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794150/pexels-photo-31794150.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 30.4,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "yoga-foundations/5",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/serene-indoor-yoga-stretch-in-sunlit-loft-31794218/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "Side view of a man resting in child's pose with his arms reaching forward in a concrete loft.",
+      "url": "https://videos.pexels.com/video-files/31794218/13544538_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794218/pexels-photo-31794218.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 40.0,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "build-your-morning-flow/1",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-performing-yoga-poses-in-industrial-studio-31794269/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "Side view of a man on hands and knees moving through cat and cow, then sitting back into child's pose, in a concrete loft.",
+      "url": "https://videos.pexels.com/video-files/31794269/13544610_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794269/pexels-photo-31794269.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 61.6,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "build-your-morning-flow/2",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-practicing-yoga-in-industrial-loft-space-31794194/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "Side view of a man in a concrete loft folding forward over his legs, then slowly rolling up to standing.",
+      "url": "https://videos.pexels.com/video-files/31794194/13544661_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794194/pexels-photo-31794194.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 35.1,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "build-your-morning-flow/3",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-practicing-yoga-in-industrial-loft-setting-31794240/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "Side view of a man in a low lunge with his back knee down, raising his arms overhead in a concrete loft.",
+      "url": "https://videos.pexels.com/video-files/31794240/13544748_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794240/pexels-photo-31794240.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 35.7,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "build-your-morning-flow/4",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-woman-doing-yoga-4352406/",
+      "creator": "olia danilevich",
+      "creatorUrl": "https://www.pexels.com/@olia-danilevich/",
+      "licence": "Pexels License",
+      "alt": "A woman in a white top holds warrior II on a mat by a misty lake shore.",
+      "url": "https://videos.pexels.com/video-files/4352406/4352406-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/4352406/asana-body-meditation-yoga-4352406.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 21.0,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "build-your-morning-flow/5",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/woman-doing-yoga-at-home-6933190/",
+      "creator": "Mikhail Nilov",
+      "creatorUrl": "https://www.pexels.com/@mikhail-nilov/",
+      "licence": "Pexels License",
+      "alt": "A woman balances in tree pose with her palms together on a dark mat in a room with grey walls.",
+      "url": "https://videos.pexels.com/video-files/6933190/6933190-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/6933190/anxiety-appartment-aromatherapy-awake-6933190.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 10.7,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "build-your-morning-flow/6",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-practicing-yoga-in-industrial-loft-space-31794150/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "Side view of a man lying face down on a mat who lifts into cobra and presses back to plank in a concrete loft.",
+      "url": "https://videos.pexels.com/video-files/31794150/13544689_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794150/pexels-photo-31794150.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 30.4,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "hips-and-lower-back/1",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/calm-meditation-in-abandoned-industrial-setting-31794200/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "A man sits cross-legged on a mat in an empty concrete loft with tall windows, breathing slowly with his eyes closed.",
+      "url": "https://videos.pexels.com/video-files/31794200/13544703_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794200/pexels-photo-31794200.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 28.6,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "hips-and-lower-back/2",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-performing-yoga-poses-in-industrial-studio-31794269/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "Side view of a man on hands and knees moving through cat and cow, then sitting back into child's pose, in a concrete loft.",
+      "url": "https://videos.pexels.com/video-files/31794269/13544610_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794269/pexels-photo-31794269.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 61.6,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "hips-and-lower-back/3",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-practicing-yoga-in-industrial-loft-setting-31794240/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "Side view of a man in a low lunge with his back knee down, raising his arms overhead in a concrete loft.",
+      "url": "https://videos.pexels.com/video-files/31794240/13544748_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794240/pexels-photo-31794240.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 35.7,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "hips-and-lower-back/4",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-practicing-yoga-in-industrial-loft-space-31794194/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "Side view of a man in a concrete loft folding forward over his legs, then slowly rolling up to standing.",
+      "url": "https://videos.pexels.com/video-files/31794194/13544661_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794194/pexels-photo-31794194.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 35.1,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "breath-and-balance/1",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/calm-meditation-in-abandoned-industrial-setting-31794200/",
+      "creator": "K (@kelly)",
+      "creatorUrl": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License",
+      "alt": "A man sits cross-legged on a mat in an empty concrete loft with tall windows, breathing slowly with his eyes closed.",
+      "url": "https://videos.pexels.com/video-files/31794200/13544703_1280_720_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/31794200/pexels-photo-31794200.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 28.6,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "breath-and-balance/2",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/woman-doing-yoga-at-home-6933190/",
+      "creator": "Mikhail Nilov",
+      "creatorUrl": "https://www.pexels.com/@mikhail-nilov/",
+      "licence": "Pexels License",
+      "alt": "A woman balances in tree pose with her palms together on a dark mat in a room with grey walls.",
+      "url": "https://videos.pexels.com/video-files/6933190/6933190-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/6933190/anxiety-appartment-aromatherapy-awake-6933190.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 10.7,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "breath-and-balance/3",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/woman-doing-stretching-6322773/",
+      "creator": "Monstera Production",
+      "creatorUrl": "https://www.pexels.com/@gabby-k/",
+      "licence": "Pexels License",
+      "alt": "Seen from behind, a woman stretches her arms overhead against a plain grey concrete wall.",
+      "url": "https://videos.pexels.com/video-files/6322773/6322773-hd_1366_720_30fps.mp4",
+      "poster": "https://images.pexels.com/videos/6322773/pexels-photo-6322773.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 29.1,
+      "resolution": "1366x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "breath-and-balance/4",
+      "group": "lesson",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/woman-doing-meditation-6438119/",
+      "creator": "Ivan S",
+      "creatorUrl": "https://www.pexels.com/@ivan-s/",
+      "licence": "Pexels License",
+      "alt": "Side profile of a woman with her eyes closed practising alternate nostril breathing in soft daylight.",
+      "url": "https://videos.pexels.com/video-files/6438119/6438119-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/6438119/pexels-photo-6438119.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 14.1,
+      "resolution": "1280x720",
+      "fills": [
+        "poster",
+        "video"
+      ]
+    },
+    {
+      "key": "gym-foundations/1",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Mixkit",
+      "pageUrl": "https://mixkit.co/free-stock-video/a-young-woman-wearing-a-black-sportswear-outfit-performs-squats-52106/",
+      "creator": "Mixkit",
+      "creatorUrl": "https://mixkit.co/@mixkit/",
+      "licence": "Mixkit Stock Video Free License",
+      "alt": "Still from the goblet squat form clip: woman doing goblet squats holding a kettlebell at her chest in a concrete gym.",
+      "url": "https://assets.mixkit.co/videos/52106/52106-thumb-720-0.jpg",
+      "notes": "Preview image of the goblet-squat exercise clip (https://mixkit.co/free-stock-video/a-young-woman-wearing-a-black-sportswear-outfit-performs-squats-52106/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "gym-foundations/2",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-woman-lifting-a-barbell-7674502/",
+      "creator": "cottonbro studio",
+      "creatorUrl": "https://www.pexels.com/@cottonbro/",
+      "licence": "Pexels License",
+      "alt": "Still from the romanian deadlift form clip: woman doing barbell Romanian deadlifts in a dark brick-walled gym, side view.",
+      "url": "https://images.pexels.com/videos/7674502/pexels-photo-7674502.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Preview image of the romanian-deadlift exercise clip (https://www.pexels.com/video/a-woman-lifting-a-barbell-7674502/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "gym-foundations/3",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-practicing-at-gym-12188783/",
+      "creator": "utopia 36",
+      "creatorUrl": "https://www.pexels.com/@utopia36/",
+      "licence": "Pexels License",
+      "alt": "Still from the lat pulldown form clip: man doing lat pulldowns on a cable machine in a dim grey gym, seen from the side and behind.",
+      "url": "https://images.pexels.com/videos/12188783/pexels-photo-12188783.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Preview image of the lat-pulldown exercise clip (https://www.pexels.com/video/man-practicing-at-gym-12188783/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "gym-foundations/4",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Mixkit",
+      "pageUrl": "https://mixkit.co/free-stock-video/man-exercising-with-a-kettlebell-4506/",
+      "creator": "alona2018",
+      "creatorUrl": "https://mixkit.co/@alona2018/",
+      "licence": "Mixkit Stock Video Free License",
+      "alt": "Still from the kettlebell swing form clip: man doing two-handed kettlebell swings in a grey gym with large windows.",
+      "url": "https://assets.mixkit.co/videos/4506/4506-thumb-720-0.jpg",
+      "notes": "Preview image of the kettlebell-swing exercise clip (https://mixkit.co/free-stock-video/man-exercising-with-a-kettlebell-4506/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "gym-foundations/5",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-person-doing-bench-press-exercise-5320004/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "Still from the bench press form clip: close-up of a man bench pressing a barbell, hands gripping the bar, in a dark gym.",
+      "url": "https://images.pexels.com/videos/5320004/pexels-photo-5320004.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Preview image of the bench-press exercise clip (https://www.pexels.com/video/a-person-doing-bench-press-exercise-5320004/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "first-pull-up/1",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/man-doing-pull-ups-9644816/",
+      "creator": "Ron Lach",
+      "creatorUrl": "https://www.pexels.com/@ron-lach/",
+      "licence": "Pexels License",
+      "alt": "A man hangs from a pull-up bar in a dim, blue-grey gym, seen from the side.",
+      "url": "https://images.pexels.com/photos/9644816/pexels-photo-9644816.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "first-pull-up/2",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-exercising-in-a-gym-5319424/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "Still from the dumbbell row form clip: man doing a single-arm dumbbell row with one knee and hand on a bench in a dark gym.",
+      "url": "https://images.pexels.com/videos/5319424/pexels-photo-5319424.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Preview image of the dumbbell-row exercise clip (https://www.pexels.com/video/man-exercising-in-a-gym-5319424/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "first-pull-up/3",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-doing-pull-ups-6389831/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "Still from the pull up negative form clip: a man hangs from a pull-up bar in a misty gym, pulls himself up and lowers back down.",
+      "url": "https://images.pexels.com/videos/6389831/pexels-photo-6389831.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Preview image of the pull-up-negative exercise clip (https://www.pexels.com/video/man-doing-pull-ups-6389831/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "first-pull-up/4",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-practicing-at-gym-12188783/",
+      "creator": "utopia 36",
+      "creatorUrl": "https://www.pexels.com/@utopia36/",
+      "licence": "Pexels License",
+      "alt": "Still from the lat pulldown form clip: man doing lat pulldowns on a cable machine in a dim grey gym, seen from the side and behind.",
+      "url": "https://images.pexels.com/videos/12188783/pexels-photo-12188783.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Preview image of the lat-pulldown exercise clip (https://www.pexels.com/video/man-practicing-at-gym-12188783/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "first-pull-up/5",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Unsplash",
+      "pageUrl": "https://unsplash.com/photos/a-man-is-doing-a-pull-up-in-a-gym-qo1pyCD02t4",
+      "creator": "Alexander Red",
+      "creatorUrl": "https://unsplash.com/@alexandered7",
+      "licence": "Unsplash License",
+      "alt": "Black-and-white photo of a man pulling himself up on the bar of a power rack.",
+      "url": "https://images.unsplash.com/photo-1604233098531-90b71b1b17a6?auto=format&fit=crop&w=1200&q=80",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "first-pull-up/6",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/a-man-in-black-tank-top-and-shorts-standing-under-the-metal-bars-6388976/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "A man in a black tank top stands calmly under steel pull-up bars in a misty gym.",
+      "url": "https://images.pexels.com/photos/6388976/pexels-photo-6388976.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "dumbbell-strength-at-home/1",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/two-dumbbells-669580/",
+      "creator": "Lukas Blazek",
+      "creatorUrl": "https://www.pexels.com/@goumbik/",
+      "licence": "Pexels License",
+      "alt": "Two iron plate-loaded dumbbells standing on end against a plain grey background.",
+      "url": "https://images.pexels.com/photos/669580/pexels-photo-669580.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "dumbbell-strength-at-home/2",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-woman-working-out-using-barbells-6389563/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "Still from the bicep curl form clip: woman doing alternating dumbbell curls in a misty gym with steel rigs.",
+      "url": "https://images.pexels.com/videos/6389563/pexels-photo-6389563.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Preview image of the bicep-curl exercise clip (https://www.pexels.com/video/a-woman-working-out-using-barbells-6389563/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "dumbbell-strength-at-home/3",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-woman-lifting-a-barbell-7674502/",
+      "creator": "cottonbro studio",
+      "creatorUrl": "https://www.pexels.com/@cottonbro/",
+      "licence": "Pexels License",
+      "alt": "Still from the romanian deadlift form clip: woman doing barbell Romanian deadlifts in a dark brick-walled gym, side view.",
+      "url": "https://images.pexels.com/videos/7674502/pexels-photo-7674502.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Preview image of the romanian-deadlift exercise clip (https://www.pexels.com/video/a-woman-lifting-a-barbell-7674502/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "dumbbell-strength-at-home/4",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/man-with-strong-hands-lifting-dumbbells-4793215/",
+      "creator": "Anete Lusina",
+      "creatorUrl": "https://www.pexels.com/@anete-lusina/",
+      "licence": "Pexels License",
+      "alt": "Man standing in an empty car park holding a heavy dumbbell in each hand at his sides, cropped at the chest.",
+      "url": "https://images.pexels.com/photos/4793215/pexels-photo-4793215.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "lower-body-power/1",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/kettlebell-in-gym-19494977/",
+      "creator": "Daniel Liu",
+      "creatorUrl": "https://www.pexels.com/@daniel-liu-830120274/",
+      "licence": "Pexels License",
+      "alt": "A single black kettlebell on a gym bench in cool, muted light.",
+      "url": "https://images.pexels.com/photos/19494977/pexels-photo-19494977.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Small printed weight mark and maker text on the kettlebell.",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "lower-body-power/2",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Mixkit",
+      "pageUrl": "https://mixkit.co/free-stock-video/a-young-woman-clad-in-black-workout-attire-exercise-at-52110/",
+      "creator": "Mixkit",
+      "creatorUrl": "https://mixkit.co/@mixkit/",
+      "licence": "Mixkit Stock Video Free License",
+      "alt": "Still from the lunge form clip: woman doing lunges holding dumbbells at her sides in a concrete gym, side view.",
+      "url": "https://assets.mixkit.co/videos/52110/52110-thumb-720-0.jpg",
+      "notes": "Preview image of the lunge exercise clip (https://mixkit.co/free-stock-video/a-young-woman-clad-in-black-workout-attire-exercise-at-52110/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "lower-body-power/3",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Mixkit",
+      "pageUrl": "https://mixkit.co/free-stock-video/man-exercising-with-a-kettlebell-4506/",
+      "creator": "alona2018",
+      "creatorUrl": "https://mixkit.co/@alona2018/",
+      "licence": "Mixkit Stock Video Free License",
+      "alt": "Still from the kettlebell swing form clip: man doing two-handed kettlebell swings in a grey gym with large windows.",
+      "url": "https://assets.mixkit.co/videos/4506/4506-thumb-720-0.jpg",
+      "notes": "Preview image of the kettlebell-swing exercise clip (https://mixkit.co/free-stock-video/man-exercising-with-a-kettlebell-4506/).",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "lower-body-power/4",
+      "group": "lesson",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/barbell-and-kettle-bell-on-a-black-mat-6628962/",
+      "creator": "Arturo EG",
+      "creatorUrl": "https://www.pexels.com/@arturo-eg-22214041/",
+      "licence": "Pexels License",
+      "alt": "A loaded barbell and a kettlebell on a black rubber gym floor.",
+      "url": "https://images.pexels.com/photos/6628962/pexels-photo-6628962.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": [
+        "poster"
+      ]
+    },
+    {
+      "key": "dumbbell-row",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-exercising-in-a-gym-5319424/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "Man doing a single-arm dumbbell row with one knee and hand on a bench in a dark gym.",
+      "url": "https://videos.pexels.com/video-files/5319424/5319424-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/5319424/pexels-photo-5319424.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 33.4,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ]
+    },
+    {
+      "key": "goblet-squat",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Mixkit",
+      "pageUrl": "https://mixkit.co/free-stock-video/a-young-woman-wearing-a-black-sportswear-outfit-performs-squats-52106/",
+      "creator": "Mixkit",
+      "creatorUrl": "https://mixkit.co/@mixkit/",
+      "licence": "Mixkit Stock Video Free License",
+      "alt": "Woman doing goblet squats holding a kettlebell at her chest in a concrete gym.",
+      "url": "https://assets.mixkit.co/videos/52106/52106-720.mp4",
+      "poster": "https://assets.mixkit.co/videos/52106/52106-thumb-720-0.jpg",
+      "durationSeconds": 12.3,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ],
+      "notes": "Faces the camera with a neutral expression; sets the kettlebell down in the last second."
+    },
+    {
+      "key": "romanian-deadlift",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-woman-lifting-a-barbell-7674502/",
+      "creator": "cottonbro studio",
+      "creatorUrl": "https://www.pexels.com/@cottonbro/",
+      "licence": "Pexels License",
+      "alt": "Woman doing barbell Romanian deadlifts in a dark brick-walled gym, side view.",
+      "url": "https://videos.pexels.com/video-files/7674502/7674502-hd_1366_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/7674502/pexels-photo-7674502.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 13.6,
+      "resolution": "1366x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ]
+    },
+    {
+      "key": "bench-press",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-person-doing-bench-press-exercise-5320004/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "Close-up of a man bench pressing a barbell, hands gripping the bar, in a dark gym.",
+      "url": "https://videos.pexels.com/video-files/5320004/5320004-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/5320004/pexels-photo-5320004.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 16.6,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ]
+    },
+    {
+      "key": "lat-pulldown",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-practicing-at-gym-12188783/",
+      "creator": "utopia 36",
+      "creatorUrl": "https://www.pexels.com/@utopia36/",
+      "licence": "Pexels License",
+      "alt": "Man doing lat pulldowns on a cable machine in a dim grey gym, seen from the side and behind.",
+      "url": "https://videos.pexels.com/video-files/12188783/12188783-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/12188783/pexels-photo-12188783.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 10.3,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ]
+    },
+    {
+      "key": "overhead-press",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-man-doing-dumbbell-shoulder-press-4367541/",
+      "creator": "Pavel Danilyuk",
+      "creatorUrl": "https://www.pexels.com/@pavel-danilyuk/",
+      "licence": "Pexels License",
+      "alt": "Man doing a seated dumbbell shoulder press in a gym with tall windows, side view.",
+      "url": "https://videos.pexels.com/video-files/4367541/4367541-hd_1280_720_30fps.mp4",
+      "poster": "https://images.pexels.com/videos/4367541/barbell-dumbbells-exercise-bike-fitness-equipment-4367541.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 24.6,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ],
+      "notes": "Close match: a seated dumbbell shoulder press, not a standing press."
+    },
+    {
+      "key": "lunge",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Mixkit",
+      "pageUrl": "https://mixkit.co/free-stock-video/a-young-woman-clad-in-black-workout-attire-exercise-at-52110/",
+      "creator": "Mixkit",
+      "creatorUrl": "https://mixkit.co/@mixkit/",
+      "licence": "Mixkit Stock Video Free License",
+      "alt": "Woman doing lunges holding dumbbells at her sides in a concrete gym, side view.",
+      "url": "https://assets.mixkit.co/videos/52110/52110-720.mp4",
+      "poster": "https://assets.mixkit.co/videos/52110/52110-thumb-720-0.jpg",
+      "durationSeconds": 16.7,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ]
+    },
+    {
+      "key": "bicep-curl",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-woman-working-out-using-barbells-6389563/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "Woman doing alternating dumbbell curls in a misty gym with steel rigs.",
+      "url": "https://videos.pexels.com/video-files/6389563/6389563-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/6389563/pexels-photo-6389563.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 28.6,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ]
+    },
+    {
+      "key": "kettlebell-swing",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Mixkit",
+      "pageUrl": "https://mixkit.co/free-stock-video/man-exercising-with-a-kettlebell-4506/",
+      "creator": "alona2018",
+      "creatorUrl": "https://mixkit.co/@alona2018/",
+      "licence": "Mixkit Stock Video Free License",
+      "alt": "Man doing two-handed kettlebell swings in a grey gym with large windows.",
+      "url": "https://assets.mixkit.co/videos/4506/4506-720.mp4",
+      "poster": "https://assets.mixkit.co/videos/4506/4506-thumb-720-0.jpg",
+      "durationSeconds": 15.7,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ]
+    },
+    {
+      "key": "farmer-carry",
+      "group": "exercise",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/man-with-strong-hands-lifting-dumbbells-4793215/",
+      "creator": "Anete Lusina",
+      "creatorUrl": "https://www.pexels.com/@anete-lusina/",
+      "licence": "Pexels License",
+      "alt": "Man standing in an empty car park holding a heavy dumbbell in each hand at his sides, cropped at the chest.",
+      "url": "https://images.pexels.com/photos/4793215/pexels-photo-4793215.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Still photo only: no clip of a real farmer carry was found, so the exercise video is null.",
+      "fills": [
+        "exercise.poster"
+      ]
+    },
+    {
+      "key": "push-up",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-doing-push-ups-6389834/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "A man lowers into a push-up on a mat in a dim, misty gym, seen from the side.",
+      "url": "https://videos.pexels.com/video-files/6389834/6389834-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/6389834/pexels-photo-6389834.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 12.6,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ]
+    },
+    {
+      "key": "glute-bridge",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/woman-doing-glute-bridge-exercise-6525487/",
+      "creator": "Polina Tankilevitch",
+      "creatorUrl": "https://www.pexels.com/@polina-tankilevitch/",
+      "licence": "Pexels License",
+      "alt": "A woman lies on a black mat and lifts her hips into a glute bridge, seen from the side against a white wall.",
+      "url": "https://videos.pexels.com/video-files/6525487/6525487-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/6525487/exercises-girl-sport-sporty-6525487.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 6.7,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ]
+    },
+    {
+      "key": "band-pull-apart",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/elderly-man-doing-exercise-at-the-gym-6892542/",
+      "creator": "Kampus Production",
+      "creatorUrl": "https://www.pexels.com/@kampus/",
+      "licence": "Pexels License",
+      "alt": "An older man pulls a green resistance band apart at shoulder height while a trainer beside him mirrors the move.",
+      "url": "https://videos.pexels.com/video-files/6892542/6892542-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/6892542/pexels-photo-6892542.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 10.8,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ],
+      "notes": "Right movement, weakest on style (red top, bright backlit window, two people)."
+    },
+    {
+      "key": "pull-up-negative",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-doing-pull-ups-6389831/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "A man hangs from a pull-up bar in a misty gym, pulls himself up and lowers back down.",
+      "url": "https://videos.pexels.com/video-files/6389831/6389831-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/6389831/pexels-photo-6389831.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 11.9,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ],
+      "notes": "Close match: a normal pull-up rep where the lowering is visible, not a slow negative."
+    },
+    {
+      "key": "bird-dog",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/woman-doing-an-exercise-position-6437929/",
+      "creator": "Marta Wave",
+      "creatorUrl": "https://www.pexels.com/@marta-wave/",
+      "licence": "Pexels License",
+      "alt": "A woman on all fours on a blue mat holds one arm forward and the opposite leg back.",
+      "url": "https://videos.pexels.com/video-files/6437929/6437929-hd_720_1280_30fps.mp4",
+      "poster": "https://images.pexels.com/videos/6437929/pexels-photo-6437929.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 10.0,
+      "resolution": "720x1280",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ],
+      "notes": "Vertical (9:16) clip; the only true bird dog clip found."
+    },
+    {
+      "key": "tricep-dip",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-doing-tricep-dip-exercise-4804798/",
+      "creator": "Ketut Subiyanto",
+      "creatorUrl": "https://www.pexels.com/@ketut-subiyanto/",
+      "licence": "Pexels License",
+      "alt": "A man does bench dips off a concrete ledge, hands behind him and legs straight, seen from the side.",
+      "url": "https://videos.pexels.com/video-files/4804798/4804798-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/4804798/pexels-photo-4804798.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 20.0,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ]
+    },
+    {
+      "key": "plank",
+      "group": "exercise",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-woman-doing-planking-6286164/",
+      "creator": "Gustavo Fring",
+      "creatorUrl": "https://www.pexels.com/@gustavo-fring/",
+      "licence": "Pexels License",
+      "alt": "A woman holds a forearm plank on a blue mat in front of a large misty window.",
+      "url": "https://videos.pexels.com/video-files/6286164/6286164-hd_1280_720_30fps.mp4",
+      "poster": "https://images.pexels.com/videos/6286164/pexels-photo-6286164.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 19.8,
+      "resolution": "1280x720",
+      "fills": [
+        "exercise.poster",
+        "exercise.video"
+      ]
+    },
+    {
+      "key": "morning-yoga-ananya",
+      "group": "replay",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-woman-doing-yoga-4352405/",
+      "creator": "olia danilevich",
+      "creatorUrl": "https://www.pexels.com/@olia-danilevich/",
+      "licence": "Pexels License",
+      "alt": "A woman on a mat by a misty lake moves from kneeling into child's pose, sphinx and a gentle back bend.",
+      "url": "https://videos.pexels.com/video-files/4352405/4352405-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/4352405/asana-body-meditation-yoga-4352405.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 23.4,
+      "resolution": "1280x720",
+      "fills": [
+        "replay"
+      ]
+    },
+    {
+      "key": "strength-basics-arjun",
+      "group": "replay",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/couple-doing-incline-push-ups-6388870/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "Two people do incline push-ups side by side on wooden boxes in a misty, dim gym.",
+      "url": "https://videos.pexels.com/video-files/6388870/6388870-hd_1280_720_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/6388870/pexels-photo-6388870.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "durationSeconds": 28.1,
+      "resolution": "1280x720",
+      "fills": [
+        "replay"
+      ]
+    },
+    {
+      "key": "teacher-yoga",
+      "group": "teacher",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/woman-in-gray-crew-neck-t-shirt-doing-concentration-6707077/",
+      "creator": "Mikhail Nilov",
+      "creatorUrl": "https://www.pexels.com/@mikhail-nilov/",
+      "licence": "Pexels License",
+      "alt": "Profile of a calm woman with her eyes closed and palms together, against a soft grey background.",
+      "url": "https://images.pexels.com/photos/6707077/pexels-photo-6707077.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Identifiable person used as a fictional sample teacher's avatar: allowed under the Pexels License for a demo, provided the app does not present her as a real FitCraft teacher or as endorsing FitCraft. Replace with a consented photo before launch.",
+      "fills": []
+    },
+    {
+      "key": "teacher-gym",
+      "group": "teacher",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/a-man-standing-under-the-pull-up-bar-6388361/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "Side view of a man in a dark tank top standing by gymnastic rings in a misty gym, looking away.",
+      "url": "https://images.pexels.com/photos/6388361/pexels-photo-6388361.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Identifiable person used as a fictional sample coach's avatar: allowed under the Pexels License for a demo, provided the app does not present him as a real FitCraft coach or as endorsing FitCraft. Replace with a consented photo before launch.",
+      "fills": []
+    },
+    {
+      "key": "class-yoga",
+      "group": "class",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/woman-in-white-tank-top-meditating-6870411/",
+      "creator": "Gustavo Fring",
+      "creatorUrl": "https://www.pexels.com/@gustavo-fring/",
+      "licence": "Pexels License",
+      "alt": "A woman in grey joggers holds warrior II on a rug beside tall windows in a pale, quiet room.",
+      "url": "https://images.pexels.com/photos/6870411/pexels-photo-6870411.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "fills": []
+    },
+    {
+      "key": "class-gym",
+      "group": "class",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/personal-trainer-guiding-woman-in-gym-workout-39219674/",
+      "creator": "Vitaly Gariev",
+      "creatorUrl": "https://www.pexels.com/@silverkblack/",
+      "licence": "Pexels License",
+      "alt": "A coach in a grey T-shirt talks a woman through a barbell lift in a grey gym with large windows.",
+      "url": "https://images.pexels.com/photos/39219674/pexels-photo-39219674.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "The client wears a pale pink top.",
+      "fills": []
+    },
+    {
+      "key": "sneaker-graphite",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/28375815/",
+      "creator": "Rohit Sharma",
+      "creatorUrl": "https://www.pexels.com/@rohit-sharma-1230131/",
+      "licence": "Pexels License",
+      "alt": "A single charcoal knit running shoe with a white sculpted midsole, seen from the side against a plain light grey background",
+      "url": "https://images.pexels.com/photos/28375815/pexels-photo-28375815.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No visible logo or text. One shoe, tilted side view. Light grey background rather than dark; small lime accent on the outsole. The Pexels page has no title or description, so the alt text is written from the image.",
+      "fills": [
+        "sneaker.sneaker-graphite"
+      ]
+    },
+    {
+      "key": "sneaker-ivory",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/product-shot-of-a-sports-shoe-23491456/",
+      "creator": "Pranay Patel",
+      "creatorUrl": "https://www.pexels.com/@pranay-patel-162267549/",
+      "licence": "Pexels License",
+      "alt": "A single off-white knit running shoe with loose laces against a black background",
+      "url": "https://images.pexels.com/photos/23491456/pexels-photo-23491456.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No visible logo. Portrait, three-quarter angle.",
+      "fills": [
+        "sneaker.sneaker-ivory"
+      ]
+    },
+    {
+      "key": "sneaker-slate",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/close-up-shot-of-a-gray-sneaker-8373049/",
+      "creator": "Sneep Crew",
+      "creatorUrl": "https://www.pexels.com/@sneepcrew/",
+      "licence": "Pexels License",
+      "alt": "A single grey sneaker in side view on a concrete floor in front of a concrete wall",
+      "url": "https://images.pexels.com/photos/8373049/pexels-photo-8373049.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "Small yellow heel tab and mint sole stripe; any heel logo is too small to read. Portrait.",
+      "fills": [
+        "sneaker.sneaker-slate"
+      ]
+    },
+    {
+      "key": "sneaker-frost",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/water-bottle-and-white-sneakers-8032734/",
+      "creator": "MART PRODUCTION",
+      "creatorUrl": "https://www.pexels.com/@mart-production/",
+      "licence": "Pexels License",
+      "alt": "A pair of plain white knit running shoes seen from above on a dark graphite exercise mat, beside a water bottle and an ab roller",
+      "url": "https://images.pexels.com/photos/8032734/pexels-photo-8032734.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No visible brand mark; the only marking is a printed size '39' on each insole. Top view of a pair with a bottle and ab roller in frame, not a single side-view shoe. Same shoot and mat as the shop dumbbells photo.",
+      "fills": [
+        "sneaker.sneaker-frost"
+      ]
+    },
+    {
+      "key": "sneaker-trail",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/shoes-by-stone-in-snow-6555893/",
+      "creator": "stein egil liland",
+      "creatorUrl": "https://www.pexels.com/@therato/",
+      "licence": "Pexels License",
+      "alt": "A pair of worn grey trail shoes frozen into snow beside a large rock",
+      "url": "https://images.pexels.com/photos/6555893/pexels-photo-6555893.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No visible logo. Cold outdoor snow scene, a used pair rather than a studio product shot.",
+      "fills": [
+        "sneaker.sneaker-trail"
+      ]
+    },
+    {
+      "key": "sneaker-court",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/trainer-in-midair-by-wall-20755674/",
+      "creator": "saeed karimi",
+      "creatorUrl": "https://www.pexels.com/@saeedkarimistudio/",
+      "licence": "Pexels License",
+      "alt": "A single navy leather court sneaker with a cream sole suspended against a neutral grey wall",
+      "url": "https://images.pexels.com/photos/20755674/pexels-photo-20755674.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No visible logo. Side-on; light grey background rather than dark.",
+      "fills": [
+        "sneaker.sneaker-court"
+      ]
+    },
+    {
+      "key": "sneaker-studio",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/hands-holding-a-pair-of-black-sneakers-19845610/",
+      "creator": "ALOK DAS",
+      "creatorUrl": "https://www.pexels.com/@alokkd1/",
+      "licence": "Pexels License",
+      "alt": "Two hands holding a pair of plain black canvas plimsolls against a black background",
+      "url": "https://images.pexels.com/photos/19845610/pexels-photo-19845610.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No visible logo. A minimal canvas shoe rather than a true barefoot/studio shoe; hands in frame.",
+      "fills": [
+        "sneaker.sneaker-studio"
+      ]
+    },
+    {
+      "key": "knit",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/a-person-wearing-beige-sneakers-9521278/",
+      "creator": "Alexas Fotos",
+      "creatorUrl": "https://www.pexels.com/@alexasfotos/",
+      "licence": "Pexels License",
+      "alt": "Macro of a cream knit sneaker upper with elastic laces",
+      "url": "https://images.pexels.com/photos/9521278/pexels-photo-9521278.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No logo. Worn on a foot; light neutral tones.",
+      "fills": [
+        "closeup.knit"
+      ]
+    },
+    {
+      "key": "sole",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/photo-of-shoe-sole-1625620/",
+      "creator": "lil artsy",
+      "creatorUrl": "https://www.pexels.com/@lilartsy/",
+      "licence": "Pexels License",
+      "alt": "Close-up of a grey rubber sneaker sole facing the camera, with a seated person blurred behind it",
+      "url": "https://images.pexels.com/photos/1625620/pexels-photo-1625620.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No legible logo. Blurred person in the background; a little red on the other shoe. Portrait.",
+      "fills": [
+        "closeup.sole"
+      ]
+    },
+    {
+      "key": "laces",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/close-up-of-gray-shoe-lace-and-stitching-detail-35582921/",
+      "creator": "Valentin Ivantsov",
+      "creatorUrl": "https://www.pexels.com/@valentin-ivantsov-2154772556/",
+      "licence": "Pexels License",
+      "alt": "Macro of flat grey laces and contrast stitching on a grey sneaker",
+      "url": "https://images.pexels.com/photos/35582921/pexels-photo-35582921.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No logo, landscape, fully grey.",
+      "fills": [
+        "closeup.laces"
+      ]
+    },
+    {
+      "key": "hero",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/black-and-white-low-top-sneakers-on-rack-1667434/",
+      "creator": "CrimsonPeak",
+      "creatorUrl": "https://www.pexels.com/@crimsonpeak-202163/",
+      "licence": "Pexels License",
+      "alt": "Black-and-white photo of a pair of low-top sneakers on a dark empty shelf",
+      "url": "https://images.pexels.com/photos/1667434/pexels-photo-1667434.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "Wide, monochrome and moody with dark space for overlay text. No legible logo. Understated rather than dramatic.",
+      "fills": [
+        "hero"
+      ]
+    },
+    {
+      "key": "yoga-mat",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/rolled-yoga-mat-on-shelf-on-the-wall-7318664/",
+      "creator": "MART PRODUCTION",
+      "creatorUrl": "https://www.pexels.com/@mart-production/",
+      "licence": "Pexels License",
+      "alt": "Rolled dark yoga mats stored upright on a wall rack in a white studio",
+      "url": "https://images.pexels.com/photos/7318664/pexels-photo-7318664.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No logo. Light background. Portrait.",
+      "fills": [
+        "shop.yoga-mat"
+      ]
+    },
+    {
+      "key": "yoga-blocks",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/close-up-shot-of-a-yoga-block-6752177/",
+      "creator": "Rachel Claire",
+      "creatorUrl": "https://www.pexels.com/@rachel-claire/",
+      "licence": "Pexels License",
+      "alt": "A cork yoga block on a dark teal-black mat over striped decking",
+      "url": "https://images.pexels.com/photos/6752177/pexels-photo-6752177.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "Cork is warm brown; small embossed round emblem on the mat. A single block.",
+      "fills": [
+        "shop.yoga-blocks"
+      ]
+    },
+    {
+      "key": "resistance-bands",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/flat-lay-of-fitness-equipment-on-white-surface-36717697/",
+      "creator": "Letícia Alvares",
+      "creatorUrl": "https://www.pexels.com/@leticia-alvares-1805702/",
+      "licence": "Pexels License",
+      "alt": "Flat lay of a folded mint resistance band, a small black dumbbell and a rolled grey mat on a white surface",
+      "url": "https://images.pexels.com/photos/36717697/pexels-photo-36717697.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No logo, cool tones, but a mixed flat lay on white. Weakest product match.",
+      "fills": [
+        "shop.resistance-bands"
+      ]
+    },
+    {
+      "key": "dumbbells",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-two-dumbbells-on-black-yoga-mat-8032748/",
+      "creator": "MART PRODUCTION",
+      "creatorUrl": "https://www.pexels.com/@mart-production/",
+      "licence": "Pexels License",
+      "alt": "Two black hex dumbbells resting on a dark ribbed mat",
+      "url": "https://images.pexels.com/photos/8032748/pexels-photo-8032748.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "Visible text: embossed '10 LB' weight marking, no brand. Warm wood floor corner at top right.",
+      "fills": [
+        "shop.dumbbells"
+      ]
+    },
+    {
+      "key": "kettlebell",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/sunlit-kettlebell-on-gym-flooring-mat-33387759/",
+      "creator": "Brunxs",
+      "creatorUrl": "https://www.pexels.com/@brunxs/",
+      "licence": "Pexels License",
+      "alt": "A black kettlebell on a gym mat in a hard band of sunlight with a long shadow",
+      "url": "https://images.pexels.com/photos/33387759/pexels-photo-33387759.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No logo, near monochrome. Portrait.",
+      "fills": [
+        "shop.kettlebell"
+      ]
+    },
+    {
+      "key": "foam-roller",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/foam-textured-roller-prepared-for-massage-6207519/",
+      "creator": "Skylar Kang",
+      "creatorUrl": "https://www.pexels.com/@skylar-kang/",
+      "licence": "Pexels License",
+      "alt": "A black textured foam roller resting on a chrome stand in a white room",
+      "url": "https://images.pexels.com/photos/6207519/pexels-photo-6207519.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No logo. Bright white setting. Portrait.",
+      "fills": [
+        "shop.foam-roller"
+      ]
+    },
+    {
+      "key": "water-bottle",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/stainless-steel-flask-on-a-surface-with-ice-cubes-7815024/",
+      "creator": "Mikhail Nilov",
+      "creatorUrl": "https://www.pexels.com/@mikhail-nilov/",
+      "licence": "Pexels License",
+      "alt": "A plain stainless steel bottle among ice cubes on a dark surface",
+      "url": "https://images.pexels.com/photos/7815024/pexels-photo-7815024.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No logo, dark, landscape. Small bamboo cap top.",
+      "fills": [
+        "shop.water-bottle"
+      ]
+    },
+    {
+      "key": "jump-rope",
+      "kind": "photo",
+      "source": "Unsplash",
+      "pageUrl": "https://unsplash.com/photos/person-holding-gray-wire-Pz2Yhpx2ZdQ",
+      "creator": "Charlotte Karlsen",
+      "creatorUrl": "https://unsplash.com/@charlottemsk",
+      "licence": "Unsplash License",
+      "alt": "A hand holding a coiled grey speed rope with white handles beside grey joggers in a gym",
+      "url": "https://images.unsplash.com/photo-1520334298038-4182dac472e8?auto=format&fit=crop&w=1200&q=80",
+      "group": "marketplace",
+      "notes": "No logo. Person partly in frame, blurred gym. Portrait.",
+      "fills": [
+        "shop.jump-rope"
+      ]
+    },
+    {
+      "key": "gym-bag",
+      "kind": "photo",
+      "source": "Unsplash",
+      "pageUrl": "https://unsplash.com/photos/close-up-of-a-black-duffel-bag-zipper-by-the-water-aiGdPDIIXts",
+      "creator": "Invisible (@invisiblelity)",
+      "creatorUrl": "https://unsplash.com/@invisiblelity",
+      "licence": "Unsplash License",
+      "alt": "Close-up of the zipper on a black leather duffel bag with a grey sea behind",
+      "url": "https://images.unsplash.com/photo-1772506715023-7e1586e2f4aa?auto=format&fit=crop&w=1200&q=80",
+      "group": "marketplace",
+      "notes": "No logo, cold blue-grey, wide. A detail shot, not the whole bag.",
+      "fills": [
+        "shop.gym-bag"
+      ]
+    },
+    {
+      "key": "running-socks",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/legs-in-socks-11212879/",
+      "creator": "Animesh Srivastava",
+      "creatorUrl": "https://www.pexels.com/@animesh-srivastava-3019173/",
+      "licence": "Pexels License",
+      "alt": "A person pulling up a plain white sock in soft white window light",
+      "url": "https://images.pexels.com/photos/11212879/pexels-photo-11212879.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "group": "marketplace",
+      "notes": "No logo. Pale rather than dark; person partly in frame. Portrait.",
+      "fills": [
+        "shop.running-socks"
+      ]
+    }
+  ]
+}

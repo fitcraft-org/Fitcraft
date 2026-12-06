@@ -1,0 +1,12 @@
+**/node_modules
+**/dist
+**/dist-e2e
+**/.turbo
+**/.expo
+**/*.tsbuildinfo
+**/.env
+**/.env.*
+.git
+mobile
+supabase
+docs

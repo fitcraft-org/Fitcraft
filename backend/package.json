@@ -1,0 +1,45 @@
+{
+  "name": "@fitcraft/backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "node scripts/dev.mjs",
+    "start": "node --enable-source-maps dist/main.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "node --env-file-if-exists=.env --import tsx src/db/migrate.ts",
+    "db:seed": "node --env-file-if-exists=.env --import tsx src/db/seed/index.ts",
+    "eval:food": "node --env-file-if-exists=.env --import tsx src/modules/ai/food-eval/run.ts",
+    "eval:intelligence": "node --env-file-if-exists=.env --import tsx src/modules/ai/intel-eval/run.ts",
+    "test:e2e": "tsc -p tsconfig.e2e.json && node --env-file-if-exists=.env.test --enable-source-maps --test --test-concurrency=1 dist-e2e/test/acceptance.e2e.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.3.1",
+    "@fastify/helmet": "^13.2.0",
+    "@fastify/rate-limit": "^11.2.1",
+    "@fitcraft/geo": "workspace:*",
+    "@fitcraft/nutrition": "workspace:*",
+    "@fitcraft/shared": "workspace:*",
+    "@nestjs/common": "^12.2.0",
+    "@nestjs/core": "^12.2.0",
+    "@nestjs/platform-fastify": "^12.2.0",
+    "drizzle-orm": "^0.45.4",
+    "fastify": "^5.12.7",
+    "jose": "^6.2.13",
+    "postgres": "^3.4.9",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.5.15",
+    "@nestjs/testing": "^12.2.0",
+    "@types/node": "^24.0.0",
+    "drizzle-kit": "^0.31.11",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3",
+    "vitest": "^5.0.5"
+  }
+}

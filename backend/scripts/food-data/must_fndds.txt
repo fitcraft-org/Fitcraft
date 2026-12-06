@@ -1,0 +1,85 @@
+^Bread, chappatti or roti$
+^Bread, puri$
+^Bread, paratha$
+^Upma$
+^Vada$
+^Dosa, with filling$
+^Dosa, plain$
+^Idli$
+^Samosa$
+^Pakora$
+^Dal$
+^Lentil curry$
+^Chicken curry$
+^Biryani with chicken$
+^Biryani with meat$
+^Biryani with vegetables$
+^Fish curry$
+^Vegetable curry$
+^Palak Paneer$
+^Channa Saag$
+^Bread, naan$
+^Cheese, paneer$
+^Chutney$
+^Rice, white, with lentils, fat added$
+^Rice, white, cooked, no added fat$
+^Rice, brown, cooked, no added fat$
+^Pizza, cheese, from restaurant or fast food, medium crust$
+^Pizza with pepperoni, from restaurant or fast food, +medium crust$
+^Hamburger, NFS$
+^Cheeseburger, NFS$
+^Chicken nuggets, NFS$
+^Hot dog sandwich, NFS, on white bun$
+^Grilled cheese sandwich, NFS$
+^Potato, french fries, NFS$
+^Pancakes, plain
+^Waffle, plain
+^Oatmeal, regular or quick, made with water, no added fat$
+^Ramen bowl, NFS$
+^Rice, fried
+^Lo mein, NFS$
+^Sushi, NFS$
+^Egg roll, with beef and/or pork$
+^Dumpling, no meat$
+^Pad Thai, NFS$
+^Quesadilla, NFS$
+^Burrito, NFS$
+^Taco, NFS$
+^Nachos, NFS$
+^Spaghetti sauce$
+^Spaghetti sauce with meat$
+^Macaroni or noodles with cheese$
+^Bagel$
+^Croissant$
+^Muffin, NFS$
+^Doughnut, NFS$
+^Pie, apple$
+^Cheesecake, plain$
+^Cookie, brownie, without icing$
+^Cookie, chocolate chip$
+^Chicken salad
+^Caesar salad
+^Coffee, brewed$
+^Tea, hot, leaf, black$
+^Milk shake with malt$
+^Fruit smoothie, NFS$
+^Yogurt, NFS$
+^Ice cream, NFS$
+^Potato, mashed, NFS$
+^Chicken thigh, coated, baked or fried, prepared with skin, skin/coating eaten
+^Chicken wing, fried, coated, from pre-cooked
+^Hummus, plain$
+^Falafel$
+^Gyro sandwich$
+^Soup, pho, with meat$
+^Kimchi$
+^Tamale, NFS$
+^Empanada, NFS$
+^Chili with meat and beans$
+^Beef stew
+^Egg omelet or scrambled egg, NFS$
+^Egg, whole, fried with oil$
+^Egg, whole, boiled or poached$
+^Toast, NFS$|^Bread, white, toasted$
+^Roll, white, soft$
+^Lemon, raw$

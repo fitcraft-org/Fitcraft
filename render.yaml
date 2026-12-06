@@ -1,0 +1,56 @@
+# Render Blueprint for the FitCraft API (free plan, Singapore).
+# Secrets are marked `sync: false`: Render asks for them in its dashboard; they never live in this repo.
+# Every key the backend reads is in backend/src/config/env.ts; docs/DEPLOY.md has the full table.
+services:
+  - type: web
+    name: fitcraft-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Matches EXPOSE in backend/Dockerfile. Render routes traffic to this port.
+      - key: PORT
+        value: "4000"
+      # Browser origins allowed to call the API directly. Leave it unset in production:
+      # the website and its admin console call the API from their own server
+      # (fitcraft-website src/lib/api.ts is server-only) and the native app does not
+      # use CORS, so no browser origin needs access. Set it in the Render dashboard
+      # (comma-separated https://host values) only if a page ever calls the API
+      # from the browser, e.g. a web build of the app.
+      - key: CORS_ORIGINS
+        sync: false
+      # Supabase session pooler URI (contains the database password).
+      - key: DATABASE_URL
+        sync: false
+      # https://<ref>.supabase.co
+      - key: SUPABASE_URL
+        sync: false
+      # https://<ref>.supabase.co/storage/v1/object/public/media
+      # Reel videos are served from the `reels` bucket next to it (same URL with /reels).
+      - key: MEDIA_BASE_URL
+        sync: false
+      # Shared secret for POST /v1/internal/jobs/* (header x-job-secret). Unset = job routes answer 404.
+      - key: JOB_SECRET
+        sync: false
+      # AI (chat and meal photos). Empty AI_PROVIDER switches AI off (endpoints answer 503).
+      - key: AI_PROVIDER
+        value: nvidia
+      - key: NVIDIA_API_KEY
+        sync: false
+      - key: NVIDIA_BASE_URL
+        value: https://integrate.api.nvidia.com/v1
+      - key: NVIDIA_MODEL
+        value: nvidia/nemotron-3.5-super-vl-120b-a12b
+      # Per-member daily AI limits (keep within the NVIDIA free tier).
+      - key: AI_CHAT_PER_DAY
+        value: "30"
+      - key: AI_FOOD_SCANS_PER_DAY
+        value: "10"
+      # SUPABASE_JWT_SECRET is deliberately not set: tokens are verified with the project's JWKS.
+      # Maps need no keys: OpenFreeMap and AWS terrain are loaded by the app; Valhalla routing
+      # is called by the backend at a fixed URL (backend/src/modules/routes/routing.ts).

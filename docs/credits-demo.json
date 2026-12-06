@@ -1,0 +1,221 @@
+{
+  "about": "Credits for the sample community's media and map data (pnpm db:seed --demo): the photos for photo posts, photo stories and profile covers (backend/src/db/seed/demo-media.ts) and the real paths behind two members' GPS history and the planned route (backend/src/db/seed/demo-paths.ts). On 2026-11-22 every photo url returned HTTP 200 with an image/jpeg content type (curl -sIL), and every pageUrl stated the Pexels License (free to use) with the creator and original resolution given here. The paths were fetched once from the FOSSGIS Valhalla server the route planner uses and are stored in the repo, so the seed never calls the network.",
+  "licences": {
+    "Pexels License": "https://www.pexels.com/license/",
+    "ODbL 1.0": "https://opendatacommons.org/licenses/odbl/1-0/"
+  },
+  "licenceNotes": [
+    "Pexels License: free for commercial use, no attribution required; identifiable people must not appear in a bad light or seem to endorse FitCraft; do not resell unaltered copies or redistribute on stock sites.",
+    "These photos are shown as posted by sample members. They show scenery, objects, backs, hands and distant figures: nobody faces the camera, so no stock face stands in for a member or endorses FitCraft. Keep every post and story labelled Sample, never attach quotes to the people in them, and replace them with consented member photos before a public launch.",
+    "Avatars stay initials: no licence-safe photo of a face can stand for a sample member without seeming to endorse FitCraft.",
+    "Route data (c) OpenStreetMap contributors, available under the Open Database License (ODbL 1.0). Show \"© OpenStreetMap contributors\" wherever these paths are drawn on a map.",
+    "The sample food diaries use only foods from the seeded catalog, credited in docs/credits-maps-food.md (USDA FoodData Central, the Indian Nutrient Databank, FitCraft recipes, Open Food Facts). Their photo estimates are samples written by the seed: no photo is stored and no AI model was called."
+  ],
+  "unfilled": [],
+  "items": [
+    {
+      "key": "run-morning.jpg",
+      "group": "community",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/foggy-morning-run-through-forest-path-35283359/",
+      "creator": "Jerry Geraldi",
+      "creatorUrl": "https://www.pexels.com/@photosbyjerryg/",
+      "licence": "Pexels License",
+      "alt": "A lone runner, small and far away, on a foggy forest path between tall dark trees.",
+      "url": "https://images.pexels.com/photos/35283359/pexels-photo-35283359.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "4160x6240",
+      "usedFor": [
+        "cover: ananya.runs",
+        "story: ananya.runs"
+      ]
+    },
+    {
+      "key": "cycling.jpg",
+      "group": "community",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/sea-city-road-landscape-7968194/",
+      "creator": "Jan Bouken",
+      "creatorUrl": "https://www.pexels.com/@jxxxxst/",
+      "licence": "Pexels License",
+      "alt": "A green bicycle parked by a low seawall, with the sea and a clear blue sky behind.",
+      "url": "https://images.pexels.com/photos/7968194/pexels-photo-7968194.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "5191x3461",
+      "usedFor": [
+        "cover: rohan.rides",
+        "post: rohan.rides"
+      ]
+    },
+    {
+      "key": "yoga.jpg",
+      "group": "community",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/rolled-yoga-mat-and-bottle-of-water-in-sunlight-4793328/",
+      "creator": "Anete Lusina",
+      "creatorUrl": "https://www.pexels.com/@anete-lusina/",
+      "licence": "Pexels License",
+      "alt": "A rolled lavender yoga mat beside a clear water bottle, against a blurred brick wall.",
+      "url": "https://images.pexels.com/photos/4793328/pexels-photo-4793328.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "6016x4016",
+      "usedFor": [
+        "cover: meera.yoga",
+        "post: meera.yoga",
+        "story: meera.yoga"
+      ]
+    },
+    {
+      "key": "strength.jpg",
+      "group": "community",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/close-up-shot-of-a-barbell-6389516/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "A loaded barbell on the floor of a misty, blue-grey gym with tall windows.",
+      "url": "https://images.pexels.com/photos/6389516/pexels-photo-6389516.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "5586x3724",
+      "usedFor": [
+        "cover: arjun.lifts",
+        "post: arjun.lifts",
+        "story: arjun.lifts"
+      ]
+    },
+    {
+      "key": "run-trail.jpg",
+      "group": "community",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/misty-forest-pathway-in-early-morning-light-29579812/",
+      "creator": "Elina Volkova",
+      "creatorUrl": "https://www.pexels.com/@miami302/",
+      "licence": "Pexels License",
+      "alt": "An empty dirt track through a misty forest of tall pines in early morning light.",
+      "url": "https://images.pexels.com/photos/29579812/pexels-photo-29579812.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "3648x5472",
+      "usedFor": [
+        "cover: kavya.trails"
+      ]
+    },
+    {
+      "key": "walk.jpg",
+      "group": "community",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/person-walking-on-a-park-walkway-14571962/",
+      "creator": "Alexis B",
+      "creatorUrl": "https://www.pexels.com/@alexis-b-1699196/",
+      "licence": "Pexels License",
+      "alt": "Black-and-white photo of one walker, far away, on a foggy park path lined with tall trees.",
+      "url": "https://images.pexels.com/photos/14571962/pexels-photo-14571962.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "1713x2571",
+      "usedFor": [
+        "cover: vikram.walks",
+        "post: vikram.walks"
+      ]
+    },
+    {
+      "key": "stretch.jpg",
+      "group": "community",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/a-person-stretching-her-leg-on-the-yoga-mat-8018976/",
+      "creator": "Roman Odintsov",
+      "creatorUrl": "https://www.pexels.com/@roman-odintsov/",
+      "licence": "Pexels License",
+      "alt": "A seated leg stretch on a dark mat outdoors, seen from above and cropped at the shoulders.",
+      "url": "https://images.pexels.com/photos/8018976/pexels-photo-8018976.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "4016x6016",
+      "usedFor": [
+        "cover: sneha.moves",
+        "post: sneha.moves"
+      ]
+    },
+    {
+      "key": "meal.jpg",
+      "group": "community",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/tray-with-rice-and-bowls-of-sauces-13243817/",
+      "creator": "Nidhin K S",
+      "creatorUrl": "https://www.pexels.com/@ksphotography/",
+      "licence": "Pexels License",
+      "alt": "A Kerala rice meal with curries and fried fish on a banana leaf, seen from above.",
+      "url": "https://images.pexels.com/photos/13243817/pexels-photo-13243817.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "3456x4778",
+      "usedFor": [
+        "cover: divya.eats",
+        "post: divya.eats",
+        "story: divya.eats",
+        "also the cover of Divya's sample story (credits-explore.json, key divya)"
+      ]
+    },
+    {
+      "key": "run-track.jpg",
+      "group": "community",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/surface-of-an-empty-running-track-18502968/",
+      "creator": "Jan van der Wolf",
+      "creatorUrl": "https://www.pexels.com/@jan-van-der-wolf-11680885/",
+      "licence": "Pexels License",
+      "alt": "An empty red running track with crisp white lane lines.",
+      "url": "https://images.pexels.com/photos/18502968/pexels-photo-18502968.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "5949x3966",
+      "usedFor": [
+        "cover: karan.marathon",
+        "post: karan.marathon",
+        "story: karan.marathon"
+      ]
+    },
+    {
+      "key": "group-run.jpg",
+      "group": "community",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/a-people-jugging-together-on-a-road-5319375/",
+      "creator": "cottonbro studio",
+      "creatorUrl": "https://www.pexels.com/@cottonbro/",
+      "licence": "Pexels License",
+      "alt": "Four runners on an empty city road under a grey sky, cropped at the chest so no faces show.",
+      "url": "https://images.pexels.com/photos/5319375/pexels-photo-5319375.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "4462x2975",
+      "usedFor": [
+        "post: ananya.runs"
+      ]
+    },
+    {
+      "key": "breath.jpg",
+      "group": "community",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/potted-plant-by-window-with-textured-glass-4753285/",
+      "creator": "Lisa Fotios",
+      "creatorUrl": "https://www.pexels.com/@fotios-photos/",
+      "licence": "Pexels License",
+      "alt": "A potted spider plant on a white windowsill against frosted glass.",
+      "url": "https://images.pexels.com/photos/4753285/pexels-photo-4753285.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "4000x6000",
+      "usedFor": [
+        "post: meera.yoga"
+      ]
+    },
+    {
+      "key": "paths",
+      "group": "routes",
+      "kind": "route data",
+      "source": "OpenStreetMap, routed by Valhalla (FOSSGIS server)",
+      "pageUrl": "https://www.openstreetmap.org/copyright",
+      "creator": "OpenStreetMap contributors",
+      "creatorUrl": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0",
+      "alt": "Walking and running paths in Delhi (Lodhi Garden, India Gate and Kartavya Path, Nehru Park, around JLN Stadium) and Bengaluru (Cubbon Park, Lalbagh, Ulsoor Lake, MG Road), snapped to OpenStreetMap paths and roads by the Valhalla pedestrian router on valhalla1.openstreetmap.de on 2026-11-22.",
+      "url": null,
+      "usedFor": [
+        "backend/src/db/seed/demo-paths.ts: the GPS tracks of Karan's and Ananya's year of history (demo-history.ts) and Karan's planned route (demo-showcase.ts)"
+      ]
+    }
+  ]
+}

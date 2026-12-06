@@ -1,0 +1,38 @@
+/**
+ * Real walking and running paths for the demo seed, snapped to OpenStreetMap
+ * paths and roads by Valhalla (pedestrian costing) on the FOSSGIS public
+ * server (valhalla1.openstreetmap.de), the same service the route planner
+ * uses. Fetched once on 2026-11-22 from a handful of waypoints around each
+ * place, out-and-back spurs at the waypoints removed, and stored here as
+ * Google-encoded polylines (precision 5), so the seed never calls the
+ * network. Route data © OpenStreetMap contributors (ODbL 1.0); credited in
+ * docs/credits-demo.json.
+ *
+ * Every path but `delhi-planned-long` is a closed loop (it ends where it
+ * starts). The sample members' history (demo-history.ts) runs laps of them,
+ * and Karan's planned route (demo-showcase.ts) is `delhi-planned-long`.
+ */
+export const DEMO_PATHS = {
+  // Lodhi Garden, the paths inside and the roads around it: 3.824 km on foot paths and roads (Valhalla pedestrian, 77 points).
+  'delhi-lodhi': 'g}nmDgmhvMSeEIuA[uFAG?Y]oHi@iLG@O@AUAIECICG@U@gBFG?cBD}@B}BDq@B?Ku@@Y@gBBmDHyDHgDFe@Ba@?_@@_@BHPZn@BBLt@@H?v@KzH@D@`@B@BB@@BB@D?B@D?B?DABADABnAjAlJjIcAvAg@p@iA|A[f@KLlAfAJHfEdEnEbEhB`BHKxApA`BfBr@T\\H|@TfIWR??a@cAqTGqA',
+  // India Gate and the Kartavya Path lawns: 7.77 km on foot paths and roads (Valhalla pedestrian, 233 points).
+  'delhi-india-gate': '_wsmDy_kvMe@TiB~@_@HQ?UGOKUOTp@DJBJh@vA~@nCJp@F`AUdAEFJHaEtIc@r@CPARBFBX@DCTCHEHMLSFIVCXAn@E|G?d@S`LOzGAV@HBNBD@BBD?D?F?FCDCBIZE^GL?J?j@EdCCv@An@ChAAx@EdBARCzAChAA~@AF?h@?PKjEAJA\\TDRJJLFNDN?PAPALEHLMNINEP?D?B`@@NERGLEHED|AtE@@@@b@KZCJ???@C@GJgF@M@_@@?T@T?fBFbABvABb@@f@B?PZ?x@@n@@DDJHJHv@@B@O`@OPGJALANA\\?b@AVITYhB?RDRTj@lAvCL@JDl@oAbFiKRa@GEEEEICGAICKAK?MBKBMDKHKJIJEHKDKBS@MFyBBaB?YDgDDgCF{B?iAJ}DD}A@a@?IE]IICO?E@GBGDGHMBO@KD_CDwCH_FDeBF_EH}DBaA?Y?a@EUMKKMEQKIOC}DKwAC?Q@SUAe@A?c@E?BcBS?HcFeAEQ?{AGKbFEhCARQAOAqACcBE?O_AAZ_P_@@YH[Lg@j@A@KIDGTeAGaAKq@_AoCE[@U@_@FU\\_@hB_Ad@U',
+  // Nehru Park, Chanakyapuri: 3.655 km on foot paths and roads (Valhalla pedestrian, 91 points).
+  'delhi-nehru-park': 'kxpmDujbvMl@oBDQl@kB@GBW?QCYAI?OBOFMJIDARILOHSBCbAiDfAqD\\eABQ?QCQASCIAIAIOUOMDQD@NBVGFGJEJCJ?H@JBHDFFFHBJDRDRFJDHB@HBNHLBHYL]HMHEL?x@\\lDvAlDzAlDzAe@zACLe@xA_@lAoAbE}AjFIROIcFuB[Mu@[UKWKaAa@}@_@aCcAE?[C_@AKDK?KJIFGLADKEAFm@jBEPm@nB',
+  // Around Jawaharlal Nehru Stadium: 6.754 km on foot paths and roads (Valhalla pedestrian, 172 points).
+  'delhi-jln': 'ihnmDydkvM?CGm@DATGO}AvD]V?|@G\\CHBBNFAF?FBFB@]@a@@_@Aa@S}A_@}A_@w@WS[Me@Ii@EaABaBHMIMIMQKOGQCcAWeJNWj@c@pEAGaDK_FCGCCGAmEXU?i@BIwCAMAMOaGAOnACL?xB@fA@T?h@@N?N?fABzBFZBH@F@`@JZLfB~@@NBN?F@D@H@D@B@@FBLLx@n@Z^h@h@BHBDDR@RARERGPKLOJMFMBM@OAMCMGKKIKmE{FsA}@PTdC~C~FlHf@b@dAr@d@RlDlAdAf@jA|@z@jAd@fAXfARhBBdCHfL@zD?@?nAGfGE~D?VV@?T?d@?FA`CAbAUnHERGVGTWSGAG?K?kADwAJ]BsBPa@iIASA_@qCN_DT}CV}CPAQAICGAIG_F?s@EwACk@Eo@KgBUWBGAOAMCQc@FgCZAKSiBQBI@AIKOGm@C]Cu@',
+  // Lodhi Garden to India Gate and back: 7.693 km on foot paths and roads (Valhalla pedestrian, 247 points).
+  'delhi-lodhi-india-gate': 'iqomDo`ivMm@BCy@e@@EcB}BHo@@y@Iw@G[IGAOSWBUMOMYAKFMHEBYXcDAe@HU`@?KI@K??EFqE?iA?q@A]EWIYGQWm@IQMUYm@Sa@sAkCyAuCAC]^KNqBsBOJI?G@E@GDu@q@QWOWGKWa@cA~@SDYCUK_@f@u@dAeA~AAFDHDH?DEASMYWkC{BeFuCQb@o@bBWr@GHGFGHEDCBEDYVsIcGoDcCuE_DMIyA_AuFmDIEe@WA?A?C@AB?FUOUS{J_HOKA@i@^e@NONEfBYPMXCfAL`@FFLHKzFAJ?Rg@AgDOs@F[~O~@@Z@l@@lBBAP?RLAR@lBFrCHJ?vAB|DJNBJHDPJLLJPDPABAHDHFNZh@fBLf@|@vCJ^JEn@jBTp@Z~@f@vAj@bBx@tBh@|ANd@DLLNHHHDX@P@ZFNJ~@j@PRR\\HRDTLHNHRDb@?nB?dDL|BHT?fCFvCHZ@v@@fADZ?T?@?VEVKBIDILMLIPGL?V@RJPPf@ITKd@UpBcAFR|CaBTKRKNMLOT_@d@m@~@oAZe@JOFIB@BAD?BABA@CBC@C@E@C?E?CAE?CAEEc@Ta@d@IbD@XYDCLIJGX@NLTLVCNRF@ZHv@Fx@Hn@A|BIDbBd@ABx@l@C',
+  // Lodhi Garden, India Gate, Kartavya Path and Nehru Park: 13.236 km on foot paths and roads (Valhalla pedestrian, 390 points).
+  'delhi-planned-long': 'iqomDo`ivMm@BCy@e@@EcB}BHo@@y@Iw@G[IGAOSWBUMOMYAKFMHEBYXcDAe@HU`@Db@CCAACCCAEAC?C?E?C@CBC@CBADABcAcAgAkAgBgByA{AcBeB_CuBYWeB}Au@u@{BsBEASMYWkC{BeFuCQb@o@bBWr@GHGFGHEDCBEDYVsIcGoDcCuE_DMIyA_AuFmDIEe@WA?A?C@AB?FUOUS{J_HOKA@i@^e@NONEfBYPMXCfAL`@FFLHKzFAJ?Rg@AgDOs@F[~O~@@?NAP?XE~BM~GGpDMhGIhEfABnBDE`CA\\?JAb@O|I]|QIjFCHC?M?AL?Pb@@f@B|@BlABxBFz@BdAB`BDD?LDNJLJ@HBFDHDDFDDDFBHBF?H?F?FC^b@xD`L?N?L?LALEFCHCHCN?L?NBLJVLNRJTDPFTPJL|AdETn@z@fCN`@HDHHP@N?L@LBJFJHFJFLDN?DLLJBJ@D?f@@\\@h@@?NCrAEbEmAl@l@bBl@dBn@hBp@lBj@dBp@nBlAfDZx@FPOLMPGRAJAJ@TDRFPPPTJPBP?PJJRbA|CBFDLJXPj@n@jBN`@L^rAvDjClIIHGJGJCLCNAL@N@LBNDLHLHJJHJDNDB@L?N?PENGLITKPAv@XYdA?PHH`A`@bLvEnDvAJ?FGXeA\\LBBDQD@NBVGFGJEJCNGPQLY^_Bh@cBj@iB`@sAFUBIBM@UAUCGAG?O@OFMHIJGLCLKJO@EFOHg@@GLq@Js@V}AFqBEgAKiBAIS}AMs@I]LGAGCQC]FOBS?SEQKSQMUEIMCKGM?[DkEBgABoA?CA_AOcAM{@AECKWcBMcAIgACeA?MEuB?G?G@q@?I@GHaBD]B[x@cGJw@NYHOJMJMFIXMlTcIfC_ATWD[?a@OsIAwACu@Ao@?EA_@IYw@}@aBgByAqAhBmC|AcCmCqCCEdBkCt@yARAZ_@Vc@T]IkAA?m@GaCeD]OcAG}@y@q@UOSAGGOCoAAWd@ABx@l@C',
+  // Cubbon Park: 3.353 km on foot paths and roads (Valhalla pedestrian, 127 points).
+  'blr-cubbon': '}~enAewqxMEEEFf@d@VFzEtEDDP@JH?@DBv@eARIFGXJLFn@Vf@I`@MHEXOTMZUp@q@`@m@FFT_@j@uAHSPc@FWJ]P_@LMt@IRE@GxB]hFo@`@IAG?UAEsFyEMUSWQYGG?@A@??`@[AA??A@MS[_@iA}AMMGIKIEEGDdBxBJLX^x@bATZ`@d@h@`@HHxC|BZT@@JHFFKLGFWb@C@GKKTKRDDuCpEo@~@{@pAwAbAm@d@UNYZUd@GPCLIRKVIHGFOHSFUFW@U?WCYIUOw@_@cAo@][UUo@_@CIEAECUISHw@dAEC?AKIQAEE{EuEWGg@e@DGDD',
+  // Lalbagh Botanical Garden: 4.739 km on foot paths and roads (Valhalla pedestrian, 199 points).
+  'blr-lalbagh': 'yjanAsipxMm@GPu@@GJa@?CFWPDj@FDOD@bANhBXHAb@]v@}@~CuDZc@h@uBXkAj@}B^_BDQDSz@uD@?D@PDD@B?FGLETGNEFSB?DBjGdBBCFCH?H@BBDDBF?HAFh@Jf@Hh@Fj@Fj@NHL\\tAJb@?BFXJb@Tv@j@D?CBCBADAB@D@@B@DRBf@DJ@\\JfAf@B@D@H@P?b@EJAJR@B@BCbA?P?J@FBFf@d@?p@@B@DHFRLLJDJBN?TAp@CPMXAT@T?ZW@i@@u@HcBD{@DHnADd@?b@BlBCr@CTOp@Oh@a@~@s@tAe@v@g@v@ABEHCHCR?RBLBHW?CARbBM@KFGJALBLFJJF?d@?PAAAFMLKJA@qD?C?A??D?D?HE?_B?oB??O?G?o@e@?YAK?QAe@GqAQu@KMAm@QcAWeBi@g@UICKC_@Ia@MYGYEWIc@Ie@KoAQDeAB{@@SBWB_A@EDc@??@EB[qGc@Fe@D_@u@Yt@aCPi@@ABOFWPo@l@F',
+  // Ulsoor Lake: 4.31 km on foot paths and roads (Valhalla pedestrian, 135 points).
+  'blr-ulsoor': 'slgnAy`wxMHBDB@E_@O[O_@O_@QWY?AIKQ[Mk@k@cIE_@@YAG@C@A?AACAAFI@ANCPAHENAL?dDHX?fB@fBHn@?B?lABHA\\?d@?|@Gr@GjCc@lASlBURYDI@UAUN`@R\\HHLJf@b@\\b@\\ZLH^PfGhBEDh@TVLPRLTZvADP@@JVFFf@Vv@^h@Jt@Hn@?bAAjCI|@AP?@FJAABAHAFKJuBfAsCnAEBe@RoAh@KDyCrAs@Z_Ad@cBt@WRUZ]`Am@vBYlAc@nAQLULYLMHe@HM?C?e@?a@AwACg@YCAEAm@[CCYg@m@qACGg@}@Wg@g@i@YYa@]]YmAmAy@s@GGs@k@AAq@e@AB}A_AyAw@GCECIC',
+  // Cubbon Park to Ulsoor Lake along MG Road: 10.993 km on foot paths and roads (Valhalla pedestrian, 497 points).
+  'blr-cubbon-ulsoor': 'mmenAwzqxMEXSpAFf@?pAOrBg@Ho@WMGYKGFSHw@dAA@UNUPKNICCA?EEECCWa@SQUOw@{@WU@ADGe@c@iCcC[YRUSQSSe@c@c@a@DE@CsBmBKKFEPSnAmAG[AU@]DWJU|@qAa@o@Mc@GQM{@?[BoA?K?OFHLKtRaHJBNKNq@Rw@@@RULQHK@A?I@G??EOAM?AA?GILmE@q@DMBGBEBECEEEjBuBHO@K`@_CFe@BMD_@@AJs@N{@Hg@VeBBOFYRmA?CDSNeA??Hg@Fc@BKDY@IFe@Hc@DY@KHk@CAA???AAC?]G[GYEADGAUEMC^eCF_@Ls@C?GABYDUF[@E@CTcBFe@PgABS@K\\_CBMf@kDBOBMBKNBBECIHW?A?C?A@E@GBIBE?S@GFo@F_@BS@EBKJu@BKHk@AGDQBMXkBMCBKBMBMBS@E?CBO@IBKHi@Z_CBQ@KEAIAE?DUNeA@KBQNgAFc@@EJo@Fg@BK@E@KDUBOFc@F_@DYBSRmAFe@Fk@F_@Dk@E?C?By@AU?G?IKe@Ka@Oc@ACEEG?U?G?C?G?mA?g@?W?g@@y@?q@?C?A?AAE?E?IAA??AGAy@KmBUC?E@?BSFCCKKEAG?G?K@AGQ?}@@kCHcA@o@?u@Ii@Kw@_@g@WGGKWGS[wAMUQSWMi@UDE`@P\\RLLRXH\\ZrALVXPDKhAb@ZJRBd@Fl@?hFID?X?d@BX@HDJ?H?D?@?p@Fd@FXB^HVBRBP@B?l@?x@?f@?L?J?bA?n@AF?B?\\?B?PNHJLNLl@@L@P?H@J?D@VCx@Ej@G^Gj@Gd@SlACREXG^Gb@CNETAJADCJGf@Kn@ADGb@OfACPAJOdAET[~BYnBAFCPALABk@zD{@vFAHMx@CLALAFADADgB|LWhBAFRDH@B@?T@J?BCHAD?BtBb@@@AD@?B@_@hCADCTMt@Ij@AJEXIb@Gd@AHEXCJGb@If@??OdAER?BSlAGXCNWdBIf@Oz@Kr@A@E^CLGd@a@~BAJINkBtBDDBDCDCDCFELB@l@VCl@IdA?DDFDBJBLBF?DAB?FADE@G?Cj@REH?D@@BF@B@D[Ps@\\i@TOHGDGHAF?HA@IJMPSTAASv@Op@OJ?B?BGj@?bDRpBE`AInA?j@B`@BDV|@BF~AfBFH?B?B?D@F@DBBBDD@HBH?BAHFm@l@D\\@LHP@VCXMROXStA',
+} as const;
+
+export type DemoPathKey = keyof typeof DEMO_PATHS;

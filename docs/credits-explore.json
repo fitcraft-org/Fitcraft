@@ -1,0 +1,338 @@
+{
+  "about": "Credits for the sample Explore media (backend/src/db/seed/demo-explore-media.ts): the sample reels and the sample real stories' covers. On 2026-11-21 every url/poster returned HTTP 200 with a video/mp4 or image/jpeg content type (curl -sIL, generic user agent), and every pageUrl returned HTTP 200 with the Pexels License stated on the page. Video length and size were read from each file (mvhd/mdhd, or the fragments of a fragmented MP4); photo resolution is the original upload.",
+  "licences": {
+    "Pexels License": "https://www.pexels.com/license/"
+  },
+  "licenceNotes": [
+    "Pexels License: free for commercial use, no attribution required; identifiable people must not appear in a bad light or seem to endorse FitCraft; do not resell unaltered copies or redistribute on stock sites.",
+    "Sample reels are shown as posted by sample members. The people in the clips are stock models, not those members: the clips were chosen so nobody faces the camera (backs, hands, feet, distant figures, point of view). Keep every reel labelled Sample, never attach quotes or endorsements to the people in them, and replace them with consented member video before a public launch.",
+    "Sample real stories are written samples labelled \"Sample story\". Their covers show scenery and objects only: never a stock face as the protagonist, never a before-and-after body.",
+    "Five clips are fragmented MP4s (the moov box carries no duration; the length is in the fragments): run-overcast-park, squat-depth, lunge-knee-track, walk-gravel-pov, ride-city-bridge. durationSeconds is stored with each reel, so the app never needs the file to report it."
+  ],
+  "unfilled": [],
+  "items": [
+    {
+      "key": "run-overcast-park",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/solo-runner-on-overcast-day-in-urban-park-29639948/",
+      "creator": "Ajmal Mohib",
+      "creatorUrl": "https://www.pexels.com/@ajmal-mohib-2051440966/",
+      "licence": "Pexels License",
+      "alt": "A lone runner, small in the frame, heads up a park path beside a grassy bank under a grey, overcast sky.",
+      "url": "https://videos.pexels.com/video-files/29639948/12752369_720_1280_60fps.mp4",
+      "poster": "https://images.pexels.com/videos/29639948/running-29639948.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 6.77,
+      "resolution": "720x1280",
+      "bytes": 3908745,
+      "fills": [
+        "video",
+        "poster"
+      ]
+    },
+    {
+      "key": "run-rain-street",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/woman-doing-jogging-5310850/",
+      "creator": "cottonbro studio",
+      "creatorUrl": "https://www.pexels.com/@cottonbro/",
+      "licence": "Pexels License",
+      "alt": "A runner far down a wet, narrow street between pale stone buildings on a grey, rainy day.",
+      "url": "https://videos.pexels.com/video-files/5310850/5310850-hd_720_1280_50fps.mp4",
+      "poster": "https://images.pexels.com/videos/5310850/pexels-photo-5310850.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 10.68,
+      "resolution": "720x1280",
+      "bytes": 3797505,
+      "fills": [
+        "video",
+        "poster"
+      ]
+    },
+    {
+      "key": "squat-depth",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-performing-squats-in-gym-with-equipment-35585574/",
+      "creator": "khezez | خزاز",
+      "creatorUrl": "https://www.pexels.com/@khezez/",
+      "licence": "Pexels License",
+      "alt": "Seen from behind, a man in a cap and black T-shirt lowers into a barbell back squat in a dark gym rack.",
+      "url": "https://videos.pexels.com/video-files/35585574/15079370_720_1280_30fps.mp4",
+      "poster": "https://images.pexels.com/videos/35585574/pexels-photo-35585574.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 14.9,
+      "resolution": "720x1280",
+      "bytes": 2641162,
+      "fills": [
+        "video",
+        "poster"
+      ]
+    },
+    {
+      "key": "lunge-knee-track",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-performing-dumbbell-lunges-in-gym-35585591/",
+      "creator": "khezez | خزاز",
+      "creatorUrl": "https://www.pexels.com/@khezez/",
+      "licence": "Pexels License",
+      "alt": "Seen from behind, a man in a grey T-shirt steps into a lunge with a dumbbell in each hand in a bright gym.",
+      "url": "https://videos.pexels.com/video-files/35585591/15079558_720_1280_30fps.mp4",
+      "poster": "https://images.pexels.com/videos/35585591/pexels-photo-35585591.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 12.5,
+      "resolution": "720x1280",
+      "bytes": 4364596,
+      "fills": [
+        "video",
+        "poster"
+      ]
+    },
+    {
+      "key": "barbell-grip",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/man-lifting-a-barbell-5319754/",
+      "creator": "Tima Miroshnichenko",
+      "creatorUrl": "https://www.pexels.com/@tima-miroshnichenko/",
+      "licence": "Pexels License",
+      "alt": "Close-up of a man's hands gripping a barbell in a dim gym; his face is out of frame.",
+      "url": "https://videos.pexels.com/video-files/5319754/5319754-hd_720_1280_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/5319754/pexels-photo-5319754.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 15.4,
+      "resolution": "720x1280",
+      "bytes": 2472060,
+      "fills": [
+        "video",
+        "poster"
+      ],
+      "notes": "Pexels title \"Man Lifting a Barbell\"; the key names what the frame shows."
+    },
+    {
+      "key": "yoga-cat-cow",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-woman-doing-yoga-exercise-7662722/",
+      "creator": "Anastasia Shuraeva",
+      "creatorUrl": "https://www.pexels.com/@anastasia-shuraeva/",
+      "licence": "Pexels License",
+      "alt": "A woman in a grey top moves between cat and cow on a dark mat on a wooden deck, bare trees behind her.",
+      "url": "https://videos.pexels.com/video-files/7662722/7662722-hd_720_1280_24fps.mp4",
+      "poster": "https://images.pexels.com/videos/7662722/assana-beautiful-calm-copy-space-7662722.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 22.62,
+      "resolution": "720x1280",
+      "bytes": 5049115,
+      "fills": [
+        "video",
+        "poster"
+      ]
+    },
+    {
+      "key": "yoga-cobra-light",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/woman-practicing-yoga-6437925/",
+      "creator": "Marta Wave",
+      "creatorUrl": "https://www.pexels.com/@marta-wave/",
+      "licence": "Pexels License",
+      "alt": "A woman lifts into cobra on a pale blue mat in a bright white room, her reflection on the wooden floor.",
+      "url": "https://videos.pexels.com/video-files/6437925/6437925-hd_720_1280_30fps.mp4",
+      "poster": "https://images.pexels.com/videos/6437925/pexels-photo-6437925.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 10.01,
+      "resolution": "720x1280",
+      "bytes": 978789,
+      "fills": [
+        "video",
+        "poster"
+      ]
+    },
+    {
+      "key": "walk-gravel-pov",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/walking-on-a-gravel-road-pov-perspective-32525299/",
+      "creator": "Vero Lova",
+      "creatorUrl": "https://www.pexels.com/@verolova/",
+      "licence": "Pexels License",
+      "alt": "Looking down at a walker's dark trousers and trainers, one step after another on a grey gravel road.",
+      "url": "https://videos.pexels.com/video-files/32525299/13870301_540_960_30fps.mp4",
+      "poster": "https://images.pexels.com/videos/32525299/pexels-photo-32525299.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 9.07,
+      "resolution": "540x960",
+      "bytes": 5134641,
+      "fills": [
+        "video",
+        "poster"
+      ],
+      "notes": "The 540x960 rendition: the 720x1280 file is 10.5 MB for 9 seconds."
+    },
+    {
+      "key": "ride-city-bridge",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/urban-cyclists-ride-over-city-bridge-37703571/",
+      "creator": "Iban Lopez Luna",
+      "creatorUrl": "https://www.pexels.com/@iban-lopez-luna-2159602676/",
+      "licence": "Pexels License",
+      "alt": "Two cyclists seen from behind ride across a long bridge lined with street lamps under a grey sky.",
+      "url": "https://videos.pexels.com/video-files/37703571/15987237_720_1280_30fps.mp4",
+      "poster": "https://images.pexels.com/videos/37703571/pexels-photo-37703571.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 8.44,
+      "resolution": "720x1280",
+      "bytes": 1587218,
+      "fills": [
+        "video",
+        "poster"
+      ]
+    },
+    {
+      "key": "mobility-shoulders",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/back-view-of-woman-stretching-back-and-arms-6446268/",
+      "creator": "Pavel Danilyuk",
+      "creatorUrl": "https://www.pexels.com/@pavel-danilyuk/",
+      "licence": "Pexels License",
+      "alt": "Back view of a person in black clasping their hands behind them to open the chest, beside a window and a radiator.",
+      "url": "https://videos.pexels.com/video-files/6446268/6446268-hd_720_1280_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/6446268/a-glass-of-water-afro-after-shower-alarm-6446268.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 17.68,
+      "resolution": "720x1280",
+      "bytes": 5196895,
+      "fills": [
+        "video",
+        "poster"
+      ]
+    },
+    {
+      "key": "first-run-laces",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/a-woman-tying-her-shoelaces-8456210/",
+      "creator": "Mikhail Nilov",
+      "creatorUrl": "https://www.pexels.com/@mikhail-nilov/",
+      "licence": "Pexels License",
+      "alt": "Close-up of hands tying the laces of black running shoes on a red running track.",
+      "url": "https://videos.pexels.com/video-files/8456210/8456210-hd_720_1280_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/8456210/pexels-photo-8456210.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 11.24,
+      "resolution": "720x1280",
+      "bytes": 2868908,
+      "fills": [
+        "video",
+        "poster"
+      ]
+    },
+    {
+      "key": "group-mobility-class",
+      "group": "reel",
+      "kind": "video",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/video/women-doing-mobility-exercises-together-7894314/",
+      "creator": "MART PRODUCTION",
+      "creatorUrl": "https://www.pexels.com/@mart-production/",
+      "licence": "Pexels License",
+      "alt": "A small group in black workout clothes spread out across a bright white studio, warming up together.",
+      "url": "https://videos.pexels.com/video-files/7894314/7894314-sd_506_960_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/7894314/pexels-photo-7894314.jpeg?auto=compress&cs=tinysrgb&w=1080",
+      "durationSeconds": 23.08,
+      "resolution": "506x960",
+      "bytes": 1647405,
+      "fills": [
+        "video",
+        "poster"
+      ],
+      "notes": "The 506x960 rendition: the next one up is 720x1366, over the 1280 px cap."
+    },
+    {
+      "key": "vikram",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/foggy-pathway-in-bournemouth-park-setting-34751709/",
+      "creator": "Tony Zohari",
+      "creatorUrl": "https://www.pexels.com/@tony-zohari-3296024/",
+      "licence": "Pexels License",
+      "alt": "A foggy morning on an empty, tree-lined park path.",
+      "url": "https://images.pexels.com/photos/34751709/pexels-photo-34751709.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "4480x6720",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "karan",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/asphalt-road-between-trees-on-foggy-day-3876469/",
+      "creator": "Tomas Anunziata",
+      "creatorUrl": "https://www.pexels.com/@tomas-anunziata-129267/",
+      "licence": "Pexels License",
+      "alt": "An empty road with yellow centre lines running into the mist between trees.",
+      "url": "https://images.pexels.com/photos/3876469/pexels-photo-3876469.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "2364x4203",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "divya",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/tray-with-rice-and-bowls-of-sauces-13243817/",
+      "creator": "Nidhin K S",
+      "creatorUrl": "https://www.pexels.com/@ksphotography/",
+      "licence": "Pexels License",
+      "alt": "A Kerala rice meal with curries and fried fish on a banana leaf, seen from above.",
+      "url": "https://images.pexels.com/photos/13243817/pexels-photo-13243817.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "3456x4778",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "lucia",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/stroller-in-alley-in-black-and-white-20322580/",
+      "creator": "Vladimir Srajber",
+      "creatorUrl": "https://www.pexels.com/@vladimirsrajber/",
+      "licence": "Pexels License",
+      "alt": "Black-and-white photo of a pram standing on a path beside a grassy verge.",
+      "url": "https://images.pexels.com/photos/20322580/pexels-photo-20322580.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "5095x3398",
+      "fills": [
+        "cover"
+      ]
+    },
+    {
+      "key": "maggie",
+      "group": "cover",
+      "kind": "photo",
+      "source": "Pexels",
+      "pageUrl": "https://www.pexels.com/photo/close-up-of-hex-dumbbells-on-gym-floor-29224210/",
+      "creator": "foad shariyati",
+      "creatorUrl": "https://www.pexels.com/@foadshariyati/",
+      "licence": "Pexels License",
+      "alt": "Two black hex dumbbells on a grey gym floor.",
+      "url": "https://images.pexels.com/photos/29224210/pexels-photo-29224210.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "resolution": "3024x4032",
+      "fills": [
+        "cover"
+      ]
+    }
+  ]
+}
