@@ -1,24 +1,28 @@
 Copyright (c) 2026 Fitcraft. All rights reserved.
 
-PROPRIETARY AND CONFIDENTIAL
+PROPRIETARY SOFTWARE: SOURCE AVAILABLE FOR REVIEW ONLY
 
 This software, including its source code, documentation, designs and data
-("the Software"), is the confidential and proprietary property of Fitcraft.
+("the Software"), is the proprietary property of Fitcraft.
 
-Access to the Software is granted only to persons expressly invited by
-Fitcraft, solely to evaluate a possible investment in or business
-relationship with Fitcraft, and subject to any non-disclosure agreement
-between that person and Fitcraft.
+The Software is made publicly visible solely so that prospective investors,
+partners and other interested parties can read and evaluate it. Making the
+source code visible does not place it in the public domain and does not make
+it open-source software.
 
-No licence or other right is granted to use, copy, modify, merge, publish,
-distribute, sublicense, sell, reverse engineer or create derivative works of
-the Software, in whole or in part, by any means. Forking, cloning to systems
-not under the invited person's direct control, or sharing the Software with
-any third party is prohibited without prior written permission from
-Fitcraft.
+You may view the Software on the platform where Fitcraft publishes it. No
+other right or licence is granted. In particular, you may not, without prior
+written permission from Fitcraft:
 
-All copies must be deleted when the evaluation ends or on request by
-Fitcraft.
+  - use, run or deploy the Software, in whole or in part, for any purpose
+    other than reviewing it;
+  - copy, modify, merge, translate or create derivative works of it;
+  - publish, distribute, sublicense, sell or otherwise make it available to
+    others, including through forks or mirrors;
+  - use it, or any part of its design, code or data, to build a competing
+    product or service.
+
+Any permission must be given in writing by Fitcraft.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED. IN NO EVENT SHALL Fitcraft BE LIABLE FOR ANY CLAIM, DAMAGES OR

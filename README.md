@@ -1,6 +1,6 @@
 # FitCraft
 
-> **Confidential.** This repository is shared with prospective investors under a non-disclosure agreement for evaluation only. Do not copy, fork, redistribute or use the code. © 2026 Fitcraft. All rights reserved. See [LICENSE](LICENSE).
+> **Source-available, not open source.** This code is published so investors and partners can review it. You may read it, but you may not use, copy, modify or redistribute it. © 2026 Fitcraft. All rights reserved. See [LICENSE](LICENSE).
 
 FitCraft is a social fitness app for iOS and Android. People record runs, rides, walks and 41 other sports with GPS. They log meals by photo, join 40-day transformation programmes and challenges with friends, and learn from a curated health library. Every number FitCraft shows is checked against real records: activities are labelled as recorded, verified or self-reported, and nutrition values come from food databases, never from an AI guess.
 
@@ -84,4 +84,4 @@ FitCraft uses open data and licensed media, each credited in the app. See [NOTIC
 
 ## Licence
 
-Proprietary and confidential. © 2026 Fitcraft. All rights reserved. Access to this repository does not grant any licence to use, copy, modify or distribute the code. See [LICENSE](LICENSE).
+Proprietary. © 2026 Fitcraft. All rights reserved. The code is visible for review only: being able to read it does not grant any licence to use, copy, modify or distribute it, in whole or in part. See [LICENSE](LICENSE).
